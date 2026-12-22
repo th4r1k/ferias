@@ -1,0 +1,533 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Férias aos 2 anos e meio</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'unsafe-inline'; style-src 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self'; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="description" content="Brincadeiras do dia, plano das férias, guia e diário para quem cuida de uma criança de 2 anos e meio.">
+<meta name="robots" content="noindex">
+<meta name="format-detection" content="telephone=no">
+<meta name="theme-color" id="tema" content="#ffcf24">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Férias">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icone-180.png">
+<link rel="icon" type="image/png" href="icone-192.png">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="gabarito.woff2">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="atkinson.woff2">
+<script>if (navigator.standalone === true || matchMedia('(display-mode: standalone)').matches) document.documentElement.classList.add('inst');</script>
+<!--ESTILO-->
+</head>
+<body>
+<div class="teto" id="teto" aria-hidden="true"></div>
+<main>
+
+<!-- HOJE -->
+<section id="v-hoje">
+  <div class="band" id="instala" hidden><div class="painel"><h2 id="instala-t">Instale no iPhone</h2>
+    <p>Depois de instalado, abre pelo ícone, em tela cheia e até sem internet.</p>
+    <button type="button" class="bt" id="bt-instala" hidden>Instalar</button>
+    <div id="passos-ios" hidden><ol class="pi">
+      <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V3M8 6.500 12 2.500l4 4M7 10H5.500v11h13V10H17"/></svg><span>No Safari, toque em <b>Compartilhar</b>.<small>Não está à vista? Abra antes o menu da página, ao lado do endereço.</small></span></li>
+      <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.500" y="3.500" width="17" height="17" rx="4"/><path d="M12 8v8M8 12h8"/></svg><span>Role a lista e toque em <b>Adicionar à Tela de Início</b>.<small>Não tem essa opção? A página abriu dentro de outro app. Copie o endereço e cole no Safari.</small></span></li>
+      <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="7" width="20" height="10" rx="5"/><circle cx="17" cy="12" r="2.600"/></svg><span>Deixe <b>Abrir como App da Web</b> ligado e toque em <b>Adicionar</b>.</span></li></ol>
+      <p style="margin-top:14px"><b>Abra pelo ícone antes de marcar qualquer coisa</b>, na primeira vez com internet. O que for marcado aqui no Safari não passa para o app.</p>
+      <div class="acoes" style="margin-top:12px"><button type="button" class="bt dois" id="bt-endereco">Copiar o endereço</button></div></div>
+  </div></div>
+  <div class="band eva f-y">
+    <div class="cabo"><div><h1 id="h-dia">Férias aos 2&nbsp;anos e meio</h1><p id="h-sub">Duas brincadeiras por dia, rotina e dois planos sem briga: chupeta e penico.</p></div>
+      <button type="button" class="icone abre-ajustes" aria-label="Ajustes"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10.3 2h3.4l.5 2.6 1.9.8 2.2-1.5 2.4 2.4-1.5 2.2.8 1.9 2.6.5v3.4l-2.6.5-.8 1.9 1.5 2.2-2.4 2.4-2.2-1.5-1.9.8-.5 2.6h-3.4l-.5-2.6-1.9-.8-2.2 1.5-2.4-2.4 1.5-2.2-.8-1.9L1.4 13.700V10.300l2.6-.5.8-1.900L3.300 5.700l2.400-2.400 2.200 1.500 1.900-.8ZM12 8.200a3.800 3.800 0 1 0 0 7.600 3.800 3.800 0 0 0 0-7.600Z"/></svg></button></div>
+    <div class="dia" id="dia" data-l="alto"></div>
+    <div class="momento" id="momento"></div>
+  </div>
+  <div class="band sec" id="comeco" hidden><h2>Deixe do jeito de vocês</h2><p>Nome, ela ou ele, hora de acordar e a data em que a escola volta. Leva um minuto, e o plano, os textos e as histórias se ajustam.</p><div class="acoes"><button type="button" class="bt abre-ajustes">Ajustar agora</button><button type="button" class="bt tres" id="comeco-nao">Agora não</button></div></div>
+  <div class="band sec"><h2>Preciso de uma ideia agora</h2><div class="chips" id="chips-hoje" role="group" aria-label="Como está aí"></div><div class="ideia" id="ideia"></div></div>
+  <div class="band sec" id="amanha"></div>
+  <div class="band sec foco" id="foco"></div>
+  <div class="band eva f-s" style="margin-top:26px"><h2>Quem fica com <span class="g">ela</span> hoje?</h2><p>Mande o dia pronto para a avó, a babá ou quem estiver em casa: as duas brincadeiras com material e cuidados, os horários e os telefones de emergência.</p><div class="acoes"><button type="button" class="bt" data-cp="dia">Copiar o dia</button><a class="bt dois" id="wa-dia" target="_blank" rel="noopener" href="https://wa.me/">Mandar no WhatsApp</a></div></div>
+  <div class="band sec"><h2 class="so">Dica do dia</h2><p class="dica" id="dica"></p></div>
+</section>
+
+<!-- BRINCAR -->
+<section id="v-brincar" hidden>
+  <div class="band eva f-b"><h1>84 brincadeiras com o que já tem em casa</h1>
+    <label class="busca"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.500" cy="10.500" r="7"/><path d="M16 16l5.500 5.500"/></svg><span class="so">Procurar brincadeira ou material</span><input type="search" id="busca" placeholder="Procurar: caixa, água, meia" autocomplete="off"></label>
+    <div class="chips" id="chips-fil" role="group" aria-label="Situação"></div>
+    <div class="chips" id="chips-area" role="group" aria-label="Campo de experiência"></div>
+    <div class="linha"><button type="button" class="bt" id="sorteia">Sortear uma</button><output id="conta" aria-live="polite"></output><button type="button" class="bt tres" id="limpa" hidden>Limpar filtros</button></div></div>
+  <div class="band" style="padding-top:6px"><p><strong>Teste do rolo:</strong> se a peça passa por dentro de um rolo de papel higiênico, é pequena demais para essa idade.</p><div id="lista-brincar"></div></div>
+</section>
+
+<!-- PLANO -->
+<section id="v-plano" hidden>
+  <div class="band eva f-s"><h1>Plano das férias</h1><p id="p-sub"></p><div class="barra" id="p-barra"><i style="width:0"></i></div><p id="p-conta"></p><div class="acoes"><button type="button" class="bt dois abre-ajustes">Mudar datas</button></div></div>
+  <div class="band" style="padding-top:8px"><p>Toque numa brincadeira para ver como faz ou trocar por outra. O plano furou? Siga do dia em que estão.</p><div id="semanas"></div></div>
+</section>
+
+<!-- GUIA -->
+<section id="v-guia" hidden>
+  <div id="g-capas"><div class="band eva f-y"><h1>Guia</h1><p>O que está por trás das brincadeiras, e o que ajuda nos dias em que nada pega.</p></div><div class="band" style="padding-top:8px"><nav class="capas" id="capas" aria-label="Capítulos"></nav></div></div>
+  <div id="g-cap" hidden><div class="band eva f-b" id="g-faixa"><a class="volta" href="#guia">‹ Todos os capítulos</a><div class="tit"><h1 id="g-tit"></h1><span id="g-ic"></span></div></div>
+  <div class="band">
+<article class="cap" hidden id="g-rotina" data-n="Rotina e jeito de brincar" data-r="Um dia previsível, poucos brinquedos, tela com medida" data-i="relogio" data-c="b">
+<p class="abre">Vale a ordem, não o relógio. Criança pequena não lê hora, mas sabe que depois do almoço vem a soneca. A tela Hoje já mostra essa ordem com desenhos: olhem juntos onde está o carrinho.</p>
+<div class="nums"><p><b>11 a 14 h</b>de sono por dia, contando a soneca<sup><a href="#fonte-1" aria-label="Fonte 1">1</a></sup></p><p><b>até 1 h</b>de tela por dia, com um adulto junto<sup><a href="#fonte-1" aria-label="Fonte 1">1</a></sup><sup><a href="#fonte-2" aria-label="Fonte 2">2</a></sup></p><p><b>3 h</b>de corpo em movimento, somando o dia todo<sup><a href="#fonte-3" aria-label="Fonte 3">3</a></sup></p></div>
+<h3>Modelo de um dia</h3>
+<p>As horas seguem o horário de acordar que está nos ajustes. Alterne uma brincadeira que gasta energia com uma que acalma.</p>
+<div id="modelo-dia"></div>
+<h3>O que faz a brincadeira funcionar</h3>
+<ul class="lista">
+<li><strong>Poucos brinquedos à vista.</strong> Guarde metade e troque a cada semana. Num estudo com crianças de 18 a 30 meses, com 4 brinquedos em vez de 16 elas brincaram mais tempo com cada um, e de mais jeitos<sup><a href="#fonte-4" aria-label="Fonte 4">4</a></sup>.</li>
+<li><strong>Duas opções, não dez.</strong> “Massinha ou livro?” dá o gosto de escolher sem travar. É para isso o botão “<span class="g">Ela</span> escolhe”, na tela Hoje.</li>
+<li><strong>Repetição é aprendizado.</strong> Se <span class="g">ela</span> pedir a mesma coisa cinco dias seguidos, está funcionando.</li>
+<li><strong>Narre mais, teste menos.</strong> “Você pôs o azul em cima” ensina mais do que perguntar a cor o tempo todo.</li>
+<li><strong>Comece junto e saia devagar.</strong> Uns minutos de atenção inteira no começo costumam render brincadeira <span class="g">sozinha</span> depois.</li>
+<li><strong>Avise antes de trocar.</strong> “Mais duas descidas no escorregador e vamos lavar a mão.”</li>
+<li><strong>Alterne agitado e calmo.</strong> Corrida antes da mesa, livro antes da soneca.</li>
+<li><strong>Deixe tempo vazio.</strong> Brincar livre, sem proposta de adulto, também é atividade educativa.</li>
+</ul>
+<h3>Precisa ensinar letras e números?</h3>
+<p>Não com folha e lápis. Contar degraus, achar numa placa a primeira letra do nome <span class="g">dela</span>, cantar e ouvir história todo dia é o estudo dessa idade.</p>
+<h3>Dia de chuva, dia difícil</h3>
+<p>Banho fora de hora resolve metade das tardes ruins. A outra metade se resolve com uma caixa de papelão grande, uma lanterna ou uma tarefa de verdade, como lavar batata. Se nada pegar, saiam de casa por quinze minutos, mesmo que seja só até a esquina.</p>
+<h3>Adulto sem forças</h3>
+<p>Há 29 brincadeiras que dá para fazer do sofá ou do chão. Em Brincar, toque em “Adulto no sofá”. A <a href="#costas">Estrada nas costas</a> é a campeã: você deita de bruços e vira pista.</p>
+<h3>Criança maior em casa</h3>
+<p>Dê à criança maior o papel de ajudante: segura a lanterna, faz a voz do fantoche, conta os pontos. E combine que brinquedo de peça pequena mora na mesa alta. Muitos engasgos acontecem com coisa que o irmão mais velho ofereceu<sup><a href="#fonte-5" aria-label="Fonte 5">5</a></sup>.</p>
+<h3>Quando a tela entra</h3>
+<ul class="lista">
+<li>Até uma hora por dia, com um adulto junto, é o limite da Sociedade Brasileira de Pediatria (SBP) dos 2 aos 5 anos<sup><a href="#fonte-2" aria-label="Fonte 2">2</a></sup>.</li>
+<li>Fora da mesa, na hora de comer<sup><a href="#fonte-1" aria-label="Fonte 1">1</a></sup>.</li>
+<li>Escolha programa curto, com história que acaba. Desligue no fim do episódio, não no meio.</li>
+<li>Assista junto e comente depois: “por que o cachorro ficou triste?”.</li>
+</ul>
+</article>
+
+<article class="cap" hidden id="g-aprender" data-n="Por que brincar ensina" data-r="O que os estudos mostram, com os limites de cada um" data-i="aprender" data-c="y">
+<p class="abre">Os pediatras americanos chegam a recomendar que o médico “receite” brincadeira: brincar com os pais e com outras crianças treina linguagem, autocontrole e convivência<sup><a href="#fonte-6" aria-label="Fonte 6">6</a></sup>. Aqui está o que há de mais útil para esta idade, e até onde cada estudo vai.</p>
+<div class="provas">
+<section><h3>Conversa de ida e volta</h3><p>Pesquisadores gravaram dias inteiros da vida de 146 crianças pequenas. Entre 18 e 24 meses, quem mais trocava turnos de conversa com adultos foi melhor em testes de linguagem e QI dez anos depois<sup><a href="#fonte-7" aria-label="Fonte 7">7</a></sup>.</p><p class="faz"><b>Em casa:</b> pergunte, espere cinco segundos e responda ao que <span class="g">ela</span> disse. Vale balbucio, vale gesto.</p><p class="lim">Mostra uma ligação forte, não prova de causa.</p></section>
+<section><h3>Menos brinquedos à vista</h3><p>Com 4 brinquedos na sala, em vez de 16, 36 crianças de 18 a 30 meses trocaram menos de brinquedo, ficaram mais tempo com cada um e inventaram mais usos<sup><a href="#fonte-4" aria-label="Fonte 4">4</a></sup>.</p><p class="faz"><b>Em casa:</b> uma caixa aberta, outra guardada, troca no domingo.</p><p class="lim">Estudo pequeno, em sessões de 15 minutos.</p></section>
+<section><h3>Contar o que está na frente</h3><p>Crianças que ouviam mais números em casa, entre 14 e 30 meses, entendiam melhor quantidade perto dos 4 anos. O que mais ajudou foi contar coisas que elas estavam vendo<sup><a href="#fonte-8" aria-label="Fonte 8">8</a></sup>.</p><p class="faz"><b>Em casa:</b> “três bananas: uma, duas, três”, apontando cada uma.</p><p class="lim">Foram 44 famílias acompanhadas.</p></section>
+<section><h3>Livro com conversa</h3><p>Juntando 16 estudos, ler fazendo perguntas aumentou o vocabulário falado, e mais aos 2 e 3 anos do que aos 4 e 5<sup><a href="#fonte-9" aria-label="Fonte 9">9</a></sup>. Já um teste com 150 crianças de 2 anos e meio a 3 não achou vantagem sobre simplesmente ler junto<sup><a href="#fonte-10" aria-label="Fonte 10">10</a></sup>.</p><p class="faz"><b>Em casa:</b> leiam todo dia. Pergunta ajuda, técnica perfeita não é preciso.</p><p class="lim">Os estudos não concordam no tamanho do efeito.</p></section>
+<section><h3>Blocos de montar</h3><p>Famílias com crianças de 1 ano e meio a 2 e meio ganharam blocos e ideias de uso. Seis meses depois, a linguagem foi melhor entre as de renda mais baixa<sup><a href="#fonte-11" aria-label="Fonte 11">11</a></sup>.</p><p class="faz"><b>Em casa:</b> serve caixa, pote e rolo de papel. Veja <a href="#torre">Torre e derruba</a>.</p><p class="lim">No grupo inteiro a diferença não ficou clara, e um fabricante de blocos pagou o estudo.</p></section>
+</div>
+<h3>O mapa da BNCC</h3>
+<p>A Base Nacional Comum Curricular organiza a educação infantil em cinco campos de experiências. São os mesmos cinco grupos daqui, com os objetivos que a escola usa de 1 ano e 7 meses a 3 anos e 11 meses<sup><a href="#fonte-12" aria-label="Fonte 12">12</a></sup>. As frases são um resumo nosso. Toque num objetivo para ver as brincadeiras que o treinam.</p>
+<div id="mapa-bncc"></div>
+</article>
+
+<article class="cap" hidden id="g-marcos" data-n="Marcos dos 30 meses" data-r="O que a maioria já faz, para marcar e levar ao pediatra" data-i="marcos" data-c="s">
+<p class="abre">Os marcos do CDC, órgão de saúde dos Estados Unidos, descrevem o que pelo menos 75% das crianças fazem até essa idade<sup><a href="#fonte-1" aria-label="Fonte 1">1</a></sup>. Não são prova. Use para escolher brincadeiras e puxar assunto na consulta: a Academia Americana de Pediatria recomenda triagem do desenvolvimento aos 9, aos 18 e justamente aos 30 meses<sup><a href="#fonte-13" aria-label="Fonte 13">13</a></sup>.</p>
+<p>Marque o que <span class="g">ela</span> já faz. Ao lado está a brincadeira que treina cada um.</p>
+<div id="lista-marcos"></div>
+<p class="resultado" id="r-marcos" role="status"></p>
+<div class="acoes"><button type="button" class="bt" id="copia-marcos">Copiar para levar ao pediatra</button></div>
+<p>Se <span class="g">ela</span> ainda não faz vários desses itens, ou perdeu algo que já fazia, leve a lista ao pediatra sem esperar a próxima consulta de rotina. <a href="#pediatra">Veja quando procurar</a>.</p>
+</article>
+
+<article class="cap" hidden id="g-escolher" data-n="Penico ou chupeta primeiro?" data-r="Um de cada vez, e como decidir por qual começar" data-i="calendario" data-c="b">
+<p class="abre">A SBP pede para não iniciar o desfralde em fase de estresse<sup><a href="#fonte-14" aria-label="Fonte 14">14</a></sup>. A Zero to Three, organização americana de primeira infância, sugere esperar quando há várias mudanças juntas<sup><a href="#fonte-15" aria-label="Fonte 15">15</a></sup>. Largar a chupeta é uma delas.</p>
+<p>As fontes não definem qual vem primeiro. A sugestão abaixo é deste guia e só aplica essa regra: uma mudança por vez.</p>
+<div class="provas">
+<section><h3>Já mostra sinais de prontidão</h3><p class="faz"><b>Penico primeiro.</b> Aproveite o interesse. A chupeta continua só para dormir até o banheiro virar rotina, umas quatro semanas.</p><p><a href="#sinais">Confira os sinais</a></p></section>
+<section><h3>Quase nenhum sinal ainda</h3><p class="faz"><b>Chupeta primeiro.</b> O penico fica no banheiro, à vista, sem cobrança. Quando os sinais aparecerem, a chupeta já terá ido embora.</p><p><a href="#chupeta">Ver as quatro etapas</a></p></section>
+<section><h3>Irmão chegando, mudança de casa, doença ou escola nova</h3><p class="faz"><b>Nenhum dos dois agora.</b> Brinquem, durmam bem e retomem quando a casa acalmar. Esperar algumas semanas não faz mal.</p></section>
+</div>
+<h3>Como isso cabe nas seis semanas</h3>
+<p>As duas primeiras têm Natal e Ano-Novo: visita, viagem, sono fora de hora. Servem para preparar. A mudança de verdade começa na semana 3. Escolha o caminho na tela Hoje ou nos ajustes, e o <a href="#plano">Plano</a> mostra o que fazer em cada semana.</p>
+<p>Férias mais curtas? Prepare durante as festas e siga a mesma ordem. O desfralde inteiro costuma levar de 6 a 12 meses<sup><a href="#fonte-14" aria-label="Fonte 14">14</a></sup>, então o objetivo das férias é começar bem, não terminar.</p>
+</article>
+
+<article class="cap" hidden id="g-chupeta" data-n="Largar a chupeta" data-r="Quatro etapas, frases prontas e ideias de despedida" data-i="chupeta" data-c="s">
+<p class="abre">Dá para ir devagar, mas o prazo é 3 anos. A Academia Americana de Odontopediatria recomenda largar até os 36 meses<sup><a href="#fonte-16" aria-label="Fonte 16">16</a></sup>. No Brasil, a Associação Brasileira de Odontopediatria e o Ministério da Saúde também tratam os 3 anos como limite, com o ideal por volta dos 2<sup><a href="#fonte-17" aria-label="Fonte 17">17</a></sup>. A SBP é mais rígida e orienta limitar o uso ao primeiro ano<sup><a href="#fonte-18" aria-label="Fonte 18">18</a></sup>. Aos 2 anos e meio, sobram uns seis meses para fazer isso com calma.</p>
+<p class="regra"><strong>Uma mudança por vez.</strong> Chupeta ou penico, nunca os dois na mesma semana. <a href="#escolher">Por qual começar?</a></p>
+<h3>O plano em quatro etapas</h3>
+<p>O intervalo de duas semanas por etapa segue a transição lenta sugerida pela Banner Health, rede de hospitais dos Estados Unidos<sup><a href="#fonte-19" aria-label="Fonte 19">19</a></sup>.</p>
+<ol class="passos">
+<li><div><h4>Tire do dia, por duas semanas</h4><p>Chupeta só para a soneca e para a noite. Ela mora numa caixa perto da cama, fora da vista e sem prendedor na roupa. Quando <span class="g">ela</span> pedir, ofereça colo, água, o bichinho ou bolhas de sabão.</p><p class="av">A Cleveland Clinic, hospital americano, aceita o uso para dormir até os 3 anos, mas não o dia inteiro nessa idade<sup><a href="#fonte-20" aria-label="Fonte 20">20</a></sup>.</p><label class="feito"><input type="checkbox" data-k="c-1">Etapa feita</label></div></li>
+<li><div><h4>Tire da soneca, por mais duas</h4><p>Repita sempre o mesmo ritual: cortina fechada, um livro, o bichinho, música baixa. É ele que vai substituir a chupeta, então precisa estar firme antes da despedida. Se a soneca encurtar, faça meia hora de descanso no quarto, com livros.</p><label class="feito"><input type="checkbox" data-k="c-2">Etapa feita</label></div></li>
+<li><div><h4>Façam a despedida, num dia calmo</h4><p>Avise dois ou três dias antes, com a mesma frase. Junte todas as chupetas da casa, da bolsa, do carro e da casa dos avós. Uma esquecida na gaveta recomeça a história.</p><label class="feito"><input type="checkbox" data-k="c-3">Etapa feita</label></div></li>
+<li><div><h4>Segure as primeiras noites</h4><p>É esperado que haja choro por alguns dias e algumas noites<sup><a href="#fonte-20" aria-label="Fonte 20">20</a></sup>. Fique perto, repita a mesma frase, faça carinho e não devolva. Evite viagem e visita nessa semana. As noites podem ser marcadas no <a href="#diario">Diário</a>.</p><label class="feito"><input type="checkbox" data-k="c-4">Etapa feita</label></div></li>
+</ol>
+<h3>O que dizer</h3>
+<dl class="falas">
+<div><dt>De dia, quando <span class="g">ela</span> pede</dt><dd>“A chupeta é da cama. Agora ela está descansando. Você quer colo ou o coelhinho?”</dd></div>
+<div><dt>No meio do choro</dt><dd>“Você queria a chupeta. É difícil mesmo. Eu fico aqui com você.”</dd></div>
+<div><dt>De madrugada</dt><dd>“A chupeta foi embora. O coelhinho está aqui. Pode dormir.”</dd></div>
+<div><dt>De manhã</dt><dd>“Você dormiu a noite inteira com o coelhinho.”</dd></div>
+</dl>
+<h3>Quatro despedidas que <span class="g">ela</span> entende</h3>
+<ul class="lista">
+<li><strong>Troca na loja.</strong> <span class="g">Ela</span> escolhe um brinquedo e paga com as chupetas. Combine antes com o vendedor.</li>
+<li><strong>Fada da chupeta.</strong> A caixinha fica perto da cama e, de manhã, tem um presente no lugar.</li>
+<li><strong>Festa do tchau.</strong> Bolo simples, um desenho e um tchau para cada chupeta.</li>
+<li><strong>Papai Noel.</strong> É tradição em muitas casas, mas o Natal tem visita, barulho e sono atrasado. Só entregue na data se a chupeta já estiver restrita à noite. Senão, mandem pelo correio em janeiro.</li>
+</ul>
+<p class="av">As três primeiras estão entre as sugestões da Cleveland Clinic<sup><a href="#fonte-20" aria-label="Fonte 20">20</a></sup>.</p>
+<h3>O que atrapalha</h3>
+<ul class="lista evite">
+<li><strong>Pimenta, vinagre ou remédio amargo no bico.</strong> Assusta e quebra a confiança.</li>
+<li><strong>Cortar ou furar a ponta.</strong> Peça que se solta pode causar asfixia<sup><a href="#fonte-18" aria-label="Fonte 18">18</a></sup>.</li>
+<li><strong>Chamar de “coisa de bebê”</strong> ou comparar com o primo.</li>
+<li><strong>Devolver no meio do choro.</strong> Se precisar recuar, recue de propósito: volte à etapa anterior e tente de novo em algumas semanas.</li>
+<li><strong>Trocar a chupeta por mamadeira</strong> para dormir. Só muda o hábito de lugar.</li>
+</ul>
+<h3>Por que vale a pena</h3>
+<ul class="lista">
+<li><strong>Mordida.</strong> O uso prolongado favorece mordida aberta e mordida cruzada<sup><a href="#fonte-16" aria-label="Fonte 16">16</a></sup>. Parando cedo, a arcada ainda pode se corrigir sozinha<sup><a href="#fonte-17" aria-label="Fonte 17">17</a></sup>.</li>
+<li><strong>Ouvido.</strong> Otite é mais comum em quem usa chupeta<sup><a href="#fonte-16" aria-label="Fonte 16">16</a></sup><sup><a href="#fonte-18" aria-label="Fonte 18">18</a></sup>.</li>
+<li><strong>Boca.</strong> Sapinho e afta aparecem mais<sup><a href="#fonte-18" aria-label="Fonte 18">18</a></sup>.</li>
+<li><strong>Fala.</strong> Boca ocupada treina menos conversa. O tamanho desse efeito ainda divide as pesquisas<sup><a href="#fonte-20" aria-label="Fonte 20">20</a></sup>.</li>
+</ul>
+<h3>Dúvidas</h3>
+<div class="duv">
+<details><summary>Posso tirar de uma vez?</summary><p>Pode. Algumas famílias preferem, e aos 2 anos e meio <span class="g">ela</span> já entende “acabou”. O caminho gradual é o que a Cleveland Clinic costuma indicar<sup><a href="#fonte-20" aria-label="Fonte 20">20</a></sup>. Escolha um, avise antes e mantenha até o fim.</p></details>
+<details><summary><span class="g">Ela</span> começou a chupar o dedo. E agora?</summary><p>Ocupe as mãos com bichinho, paninho ou massinha, sem bronca e sem tapar a mão. Se durar semanas, converse com o odontopediatra.</p></details>
+<details><summary>A soneca sumiu</summary><p>Acontece por alguns dias. Mantenha o descanso no quarto, no mesmo horário, e antecipe um pouco a noite se <span class="g">ela</span> estiver <span class="g">exausta</span>.</p></details>
+<details><summary>Ficou doente no meio do plano</summary><p>Pare onde está, cuide <span class="g">dela</span> e retome depois de alguns dias bem. Não precisa voltar ao começo.</p></details>
+<details><summary>A escola ou a avó ainda dá chupeta</summary><p>Combine a data, a frase e o bichinho. A regra precisa ser a mesma em todos os lugares, senão a negociação recomeça em cada um.</p></details>
+<details><summary>Os dentes da frente já não se encostam</summary><p>Marque o odontopediatra. Parar é o primeiro passo, e quanto antes, maior a chance de a arcada se corrigir sozinha<sup><a href="#fonte-17" aria-label="Fonte 17">17</a></sup>.</p></details>
+<details><summary>Já tentamos tudo e não saiu</summary><p>A SBP sugere buscar apoio profissional quando o hábito está estabelecido e a família quer retirar<sup><a href="#fonte-18" aria-label="Fonte 18">18</a></sup>. Pediatra e odontopediatra são a porta de entrada.</p></details>
+</div>
+</article>
+
+<article class="cap" hidden id="g-banheiro" data-n="Sair da fralda" data-r="Sinais, sete passos, cocô, noite e quando parar" data-i="penico" data-c="b">
+<p class="abre">Quem dá o ritmo é a criança. A SBP recomenda começar só quando aparecem os sinais de prontidão, o que costuma acontecer entre 24 e 36 meses<sup><a href="#fonte-14" aria-label="Fonte 14">14</a></sup>. Com 30 meses, <span class="g">ela</span> está bem no meio da faixa.</p>
+<div class="nums"><p><b>3 a 5 min</b>é o máximo <span class="g">sentada</span> no penico, por vez<sup><a href="#fonte-14" aria-label="Fonte 14">14</a></sup></p><p><b>6 a 12 meses</b>costuma durar o processo inteiro<sup><a href="#fonte-14" aria-label="Fonte 14">14</a></sup></p><p><b>1 a 3 meses</b>de pausa, se <span class="g">ela</span> recusar<sup><a href="#fonte-14" aria-label="Fonte 14">14</a></sup></p></div>
+<p class="regra"><strong>Uma mudança por vez.</strong> A SBP pede para não começar em fase de estresse<sup><a href="#fonte-14" aria-label="Fonte 14">14</a></sup>, e a Zero to Three, organização americana de primeira infância, sugere esperar quando há várias mudanças juntas<sup><a href="#fonte-15" aria-label="Fonte 15">15</a></sup>. Largar a chupeta é uma delas. <a href="#escolher">Por qual começar?</a></p>
+<h3 id="sinais">Sinais de que dá para começar</h3>
+<p>Marque o que já acontece. Os cinco em negrito aparecem tanto na lista da SBP<sup><a href="#fonte-14" aria-label="Fonte 14">14</a></sup> quanto na da Academia Americana de Pediatria<sup><a href="#fonte-21" aria-label="Fonte 21">21</a></sup>. É um apoio para observar, não um teste.</p>
+<div class="sin" id="lista-sinais">
+<fieldset><legend>Corpo</legend>
+<label class="ck es"><input type="checkbox" data-k="s-seca" data-falta="ficar ~seca por 2 horas"><span>Fica com a fralda seca por 2 horas ou mais</span></label>
+<label class="ck es"><input type="checkbox" data-k="s-anda" data-falta="ir ao banheiro e ajudar com a roupa"><span>Vai andando até o banheiro, senta e ajuda a tirar a roupa</span></label>
+<label class="ck"><input type="checkbox" data-k="s-senta"><span>Aguenta <span class="g">sentada</span> de 3 a 5 minutos</span></label>
+<label class="ck"><input type="checkbox" data-k="s-brinca"><span>Fica mais de 5 minutos na mesma brincadeira</span></label></fieldset>
+<fieldset><legend>Comunicação</legend>
+<label class="ck es"><input type="checkbox" data-k="s-entende" data-falta="seguir instruções simples"><span>Entende e segue instruções simples</span></label>
+<label class="ck es"><input type="checkbox" data-k="s-avisa" data-falta="mostrar que vai fazer"><span>Mostra que vai fazer: avisa, para, agacha, faz força</span></label>
+<label class="ck"><input type="checkbox" data-k="s-palavra"><span>Tem palavra ou gesto para xixi e cocô</span></label>
+<label class="ck"><input type="checkbox" data-k="s-banho"><span>Conta que está fazendo xixi no banho</span></label></fieldset>
+<fieldset><legend>Vontade</legend>
+<label class="ck es"><input type="checkbox" data-k="s-incomoda" data-falta="se incomodar com a fralda ou pedir o penico"><span>Se incomoda com a fralda suja, ou pede penico, cueca ou calcinha</span></label>
+<label class="ck"><input type="checkbox" data-k="s-curiosa"><span>Tem curiosidade por quem usa o banheiro</span></label>
+<label class="ck"><input type="checkbox" data-k="s-imita"><span>Gosta de imitar os adultos</span></label>
+<label class="ck"><input type="checkbox" data-k="s-sozinha"><span>Quer fazer <span class="g">sozinha</span> e diz “não” com gosto</span></label></fieldset>
+</div>
+<p class="resultado" id="resultado" role="status">Marque o que já acontece em casa.</p>
+<h3>O que separar antes</h3>
+<div class="sin">
+<div><label class="ck"><input type="checkbox" data-k="k-penico"><span>Penico firme e baixo, com os pés <span class="g">dela</span> apoiados no chão</span></label>
+<label class="ck"><input type="checkbox" data-k="k-redutor"><span>Redutor de assento e banquinho, se forem usar o vaso</span></label>
+<label class="ck"><input type="checkbox" data-k="k-roupa"><span>8 a 10 cuecas ou calcinhas e shorts de elástico, sem botão nem macacão</span></label></div>
+<div><label class="ck"><input type="checkbox" data-k="k-capa"><span>Capa impermeável para o colchão</span></label>
+<label class="ck"><input type="checkbox" data-k="k-pano"><span>Pano de chão à mão e produto de limpeza trancado</span></label></div>
+<div><label class="ck"><input type="checkbox" data-k="k-livro"><span>Um livro para ler no penico</span></label>
+<label class="ck"><input type="checkbox" data-k="k-palavras"><span>Palavras combinadas entre todos os adultos: xixi, cocô, penico, pênis, vulva</span></label></div>
+</div>
+<h3>Passo a passo</h3>
+<ol class="passos">
+<li><div><h4>Apresente o penico</h4><p>Ele é <span class="g">dela</span>: <span class="g">ela</span> escolhe, toca, senta <span class="g">vestida</span> e põe o boneco para sentar. Deixe ver um adulto usar o banheiro e lavar as mãos<sup><a href="#fonte-14" aria-label="Fonte 14">14</a></sup>.</p><p class="av">Avance quando <span class="g">ela</span> sentar sem medo.</p><label class="feito"><input type="checkbox" data-k="b-1">Etapa feita</label></div></li>
+<li><div><h4>Sente sem fralda, em horários fixos</h4><p>Ao acordar, depois das refeições, antes do banho e de dormir. Logo depois de tirar uma fralda molhada é um bom momento<sup><a href="#fonte-14" aria-label="Fonte 14">14</a></sup>. Com livro, por poucos minutos, e <span class="g">ela</span> levanta quando quiser. Não saiu nada? Tudo bem.</p><p class="av">Avance quando o xixi cair no penico algumas vezes.</p><label class="feito"><input type="checkbox" data-k="b-2">Etapa feita</label></div></li>
+<li><div><h4>Três dias em casa, sem fralda</h4><p>Sem visita e sem viagem. O penico fica no cômodo onde vocês estão. Convide nas trocas de atividade, mais ou menos a cada duas horas. “Hora do penico” funciona melhor do que “quer fazer xixi?”, porque nessa idade a resposta quase sempre é não.</p><p class="av">Avance quando <span class="g">ela</span> começar a avisar ou a correr para o penico.</p><label class="feito"><input type="checkbox" data-k="b-3">Etapa feita</label></div></li>
+<li><div><h4>Cueca ou calcinha de dia</h4><p>A Academia Americana de Pediatria sugere trocar logo no começo<sup><a href="#fonte-21" aria-label="Fonte 21">21</a></sup>. A SBP fala em calça de treino depois de uma semana ou mais de sucesso<sup><a href="#fonte-14" aria-label="Fonte 14">14</a></sup>. Escolha um jeito e mantenha.</p><label class="feito"><input type="checkbox" data-k="b-4">Etapa feita</label></div></li>
+<li><div><h4>Saia de casa</h4><p>Xixi antes de sair, penico portátil ou redutor dobrável, duas trocas e um saco. Comece por passeios de menos de uma hora.</p><label class="feito"><input type="checkbox" data-k="b-5">Etapa feita</label></div></li>
+<li><div><h4>Passe para o vaso</h4><p>Só quando <span class="g">ela</span> estiver <span class="g">segura</span> no penico. O redutor precisa ficar firme e os pés, apoiados num banquinho<sup><a href="#fonte-14" aria-label="Fonte 14">14</a></sup>. Deixe que <span class="g">ela</span> dê a descarga, se quiser<sup><a href="#fonte-21" aria-label="Fonte 21">21</a></sup>.</p><label class="feito"><input type="checkbox" data-k="b-6">Etapa feita</label></div></li>
+<li><div><h4>Soneca e noite, por último</h4><p>Segurar o xixi dormindo depende de amadurecimento, não de treino. Fralda à noite é normal: a SBP só fala em enurese depois dos 5 anos<sup><a href="#fonte-22" aria-label="Fonte 22">22</a></sup>. Tente tirar quando <span class="g">ela</span> amanhecer <span class="g">seca</span> por uma ou duas semanas seguidas.</p><label class="feito"><input type="checkbox" data-k="b-7">Etapa feita</label></div></li>
+</ol>
+<p>Para acompanhar horários e escapes, use o <a href="#diario-penico">registro do penico</a>, no Diário. É a anotação que o pediatra costuma pedir.</p>
+<h3>O que dizer</h3>
+<dl class="falas">
+<div><dt>Acertou</dt><dd>“Você sentiu o xixi e foi até o penico.”</dd></div>
+<div><dt>Escapou</dt><dd>“O xixi escapou. Vamos trocar juntos.”</dd></div>
+<div><dt>Recusou</dt><dd>“Tudo bem. Depois a gente tenta.”</dd></div>
+<div><dt>Está se espremendo no meio da brincadeira</dt><dd>“Seu corpo está avisando. O carrinho espera aqui.”</dd></div>
+</dl>
+<p>Elogio simples e específico basta. SBP e Academia Americana desaconselham doce ou brinquedo como prêmio<sup><a href="#fonte-14" aria-label="Fonte 14">14</a></sup><sup><a href="#fonte-21" aria-label="Fonte 21">21</a></sup>, e a Zero to Three lembra que festa demais também pesa quando não sai nada<sup><a href="#fonte-15" aria-label="Fonte 15">15</a></sup>.</p>
+<h3>Cocô costuma demorar mais</h3>
+<p>Cerca de 20% das crianças passam pelo menos um mês recusando fazer cocô no penico ou no vaso<sup><a href="#fonte-14" aria-label="Fonte 14">14</a></sup>. Forçar piora.</p>
+<ul class="lista">
+<li><strong>Faça uma ponte.</strong> Primeiro, cocô na fralda, mas dentro do banheiro. Depois, <span class="g">sentada</span> no penico ainda de fralda. Depois, sem.</li>
+<li><strong>Use o relógio do intestino.</strong> Sente depois das refeições, com os pés apoiados.</li>
+<li><strong>Cuide do prato.</strong> Água ao longo do dia, fruta, legume, feijão.</li>
+<li><strong>Cocô duro, em bolinhas, ou dor:</strong> trate a prisão de ventre com o pediatra antes de seguir com o desfralde<sup><a href="#fonte-14" aria-label="Fonte 14">14</a></sup>. Nada de laxante por conta própria.</li>
+</ul>
+<h3>Higiene</h3>
+<ul class="lista">
+<li>Limpar da frente para trás, sobretudo nas meninas, que sentam com as pernas afastadas<sup><a href="#fonte-21" aria-label="Fonte 21">21</a></sup>.</li>
+<li>Meninos começam sentados. Em pé vem depois, quando o cocô já estiver resolvido.</li>
+<li>Mãos lavadas sempre, mesmo quando não saiu nada.</li>
+<li>Quem termina de limpar o cocô ainda é o adulto, por um bom tempo.</li>
+</ul>
+<h3>O que atrapalha</h3>
+<ul class="lista evite">
+<li><strong>Castigo, bronca ou vergonha</strong> por causa de escape<sup><a href="#fonte-14" aria-label="Fonte 14">14</a></sup>.</li>
+<li><strong>Segurar no penico à força</strong> ou deixar <span class="g">sentada</span> mais de 5 minutos<sup><a href="#fonte-14" aria-label="Fonte 14">14</a></sup>.</li>
+<li><strong>Dizer que é sujo, fedido ou nojento</strong><sup><a href="#fonte-14" aria-label="Fonte 14">14</a></sup><sup><a href="#fonte-21" aria-label="Fonte 21">21</a></sup>.</li>
+<li><strong>Cada adulto de um jeito.</strong> Combine palavras, horários e a reação ao escape<sup><a href="#fonte-14" aria-label="Fonte 14">14</a></sup>.</li>
+<li><strong>Perguntar a cada dez minutos.</strong> <span class="g">Ela</span> para de ouvir o próprio corpo.</li>
+</ul>
+<h3>Quando parar</h3>
+<p>Choro na hora do penico, xixi ou cocô preso, briga todo dia: pare por 1 a 3 meses<sup><a href="#fonte-14" aria-label="Fonte 14">14</a></sup>. Volte à fralda sem sermão, deixe o penico à vista e recomece na etapa 1. Se <span class="g">ela</span> estiver prendendo o cocô, fale também com o pediatra. Segundo a SBP, quando não dá certo, na maioria das vezes faltavam os sinais de prontidão<sup><a href="#fonte-23" aria-label="Fonte 23">23</a></sup>.</p>
+<h3>Ainda de fralda aos 2 anos e meio é normal</h3>
+<div class="bar"><div>2 anos e meio<span><i style="width:22%">22%</i></span></div><div>3 anos e meio<span><i style="width:88%">88%</i></span></div></div>
+<p>É a parcela que já saiu da fralda, em dados dos Estados Unidos citados pela Zero to Three<sup><a href="#fonte-15" aria-label="Fonte 15">15</a></sup>. No Brasil, a SBP cita média de início aos 22 meses e de conclusão aos 27, mas registra que, em 50 anos, a idade média de conclusão subiu de 24 para 36 a 39 meses<sup><a href="#fonte-14" aria-label="Fonte 14">14</a></sup>.</p>
+<h3>Dúvidas</h3>
+<div class="duv">
+<details><summary>Penico ou vaso com redutor?</summary><p>Penico no começo. Os pés ficam no chão, a posição ajuda, há menos medo de cair e dá para levar junto<sup><a href="#fonte-14" aria-label="Fonte 14">14</a></sup>.</p></details>
+<details><summary>Desfralde em três dias funciona?</summary><p>Três dias em casa são um bom começo, não um prazo. O processo inteiro costuma levar de 6 a 12 meses<sup><a href="#fonte-14" aria-label="Fonte 14">14</a></sup>.</p></details>
+<details><summary>Verão é a melhor época?</summary><p>Ajuda na roupa leve e na secagem. Não substitui os sinais de prontidão.</p></details>
+<details><summary><span class="g">Ela</span> tem medo da descarga</summary><p>Dê a descarga depois que <span class="g">ela</span> sair do banheiro, ou deixe que <span class="g">ela</span> aperte<sup><a href="#fonte-21" aria-label="Fonte 21">21</a></sup>. O <a href="#teatro">teatro de meias</a> ajuda a falar disso.</p></details>
+<details><summary>Estava indo bem e voltou a escapar</summary><p>É comum em fase de estresse, e costuma voltar ao que era quando a casa acalma<sup><a href="#fonte-15" aria-label="Fonte 15">15</a></sup>. Retome os horários fixos por uns dias. Se vier com dor, febre ou cocô preso, fale com o pediatra.</p></details>
+<details><summary>Tem viagem no meio</summary><p>Leve o penico e mantenha os horários. Fralda no trajeto longo não estraga o processo, desde que você explique: “é só para a estrada”.</p></details>
+<details><summary>Fralda-calça ajuda?</summary><p>É útil em passeio. No dia a dia, para <span class="g">ela</span>, continua parecendo fralda.</p></details>
+</div>
+</article>
+
+<article class="cap" hidden id="g-birras" data-n="Quando a birra vier" data-r="Seis passos para atravessar sem brigar" data-i="birra" data-c="y">
+<p class="abre">Com tanta novidade, a frustração aparece. Nessa idade <span class="g">ela</span> sente muito e ainda fala pouco. Antes de tudo, confira os quatro gatilhos de sempre: fome, sono, calor e troca repentina de atividade.</p>
+<ol class="passos">
+<li><div><h4>Chegue perto e baixe a voz</h4><p>O seu corpo calmo é o primeiro recado.</p></div></li>
+<li><div><h4>Dê nome ao que <span class="g">ela</span> sente</h4><p>“Você ficou com raiva porque a água acabou.”</p></div></li>
+<li><div><h4>Mantenha o limite em uma frase</h4><p>“Não pode bater. Eu seguro a sua mão.”</p></div></li>
+<li><div><h4>Ofereça duas saídas</h4><p>“Colo ou almofada?”</p></div></li>
+<li><div><h4>Espere passar</h4><p>Explicação longa não entra no meio do choro.</p></div></li>
+<li><div><h4>Abrace e siga o dia</h4><p>Depois, repare no que quer ver de novo: “você esperou a sua vez”.</p></div></li>
+</ol>
+<h3>Para ensaiar na calma</h3>
+<p><a href="#flor-vela">Cheira a flor, sopra a vela</a> só funciona na hora da raiva se já for brincadeira conhecida. <a href="#caretas">Caretas no espelho</a> e <a href="#teatro">Teatro de meias</a> dão as palavras que faltam no choro.</p>
+<h3>Em público</h3>
+<p>Leve para um canto mais quieto, agache e use a mesma frase de casa. Quem olha torto não precisa de resposta. Se <span class="g">ela</span> se joga no chão, afaste o que machuca e fique ao lado.</p>
+</article>
+
+<article class="cap" hidden id="g-seguranca" data-n="Segurança e engasgo" data-r="Água, desengasgo, sol, mosquito e casa" data-i="boia" data-c="v">
+<p class="abre">O que não dá para improvisar. O afogamento é a segunda maior causa de morte entre 1 e 4 anos no Brasil, e mais da metade das mortes até os 9 anos acontece em casa<sup><a href="#fonte-24" aria-label="Fonte 24">24</a></sup>. Bastam de 3 a 5 centímetros de água<sup><a href="#fonte-25" aria-label="Fonte 25">25</a></sup>.</p>
+<div class="tel"><p><b><a href="tel:192">192</a></b>SAMU</p><p><b><a href="tel:193">193</a></b>Bombeiros</p><p><b><a href="tel:08007226001">0800 722 6001</a></b>Disque-Intoxicação, da Anvisa</p></div>
+<h3 id="engasgo">Engasgou: o que fazer</h3>
+<p>A orientação mudou em outubro de 2025: agora se começa pelas pancadas nas costas<sup><a href="#fonte-26" aria-label="Fonte 26">26</a></sup>. Vale para crianças acima de 1 ano. Em bebê menor a manobra é outra.</p>
+<div class="socorro">
+<section><h4>Tosse, chora ou fala</h4><p>Não bata nem aperte. Incentive a tossir e fique junto. Se não melhorar, ligue para o <a href="tel:192">192</a><sup><a href="#fonte-27" aria-label="Fonte 27">27</a></sup>.</p></section>
+<section class="grave"><h4>Não tosse, não fala, não respira</h4>
+<ol><li>Peça para alguém ligar para <a href="tel:192">192</a> ou <a href="tel:193">193</a>. Sem ninguém por perto, comece a manobra e ligue no viva-voz.</li><li>Ajoelhe atrás <span class="g">dela</span> e incline o corpo para a frente, apoiado no seu braço.</li><li>Dê <b>5 pancadas</b> firmes entre as escápulas, com a base da mão.</li><li>Não saiu? Punho fechado acima do umbigo e abaixo do osso do peito, a outra mão por cima, e <b>5 apertões</b> para dentro e para cima.</li><li>Alterne 5 e 5 até sair ou até chegar ajuda. Em criança pequena, com menos de 20 kg, use força moderada<sup><a href="#fonte-27" aria-label="Fonte 27">27</a></sup>.</li></ol></section>
+<section class="grave"><h4>Desmaiou</h4><p>Deite no chão, com o <a href="tel:192">192</a> na linha, e comece as compressões no peito, de 100 a 120 por minuto<sup><a href="#fonte-26" aria-label="Fonte 26">26</a></sup>. Olhe a boca antes de cada ventilação e tire só o que estiver vendo. Nunca passe o dedo às cegas<sup><a href="#fonte-27" aria-label="Fonte 27">27</a></sup>.</p></section>
+</div>
+<p>Ler não substitui praticar: um curso de primeiros socorros de poucas horas vale a viagem. Depois de uma manobra de desengasgo, leve ao pronto-socorro mesmo que pareça bem.</p>
+<h3>Para não engasgar</h3><ul class="lista">
+<li><strong>Teste do rolo:</strong> se a peça passa por dentro de um rolo de papel higiênico, é pequena demais para essa idade.</li>
+<li>Uva e tomate-cereja em quatro, no comprimento.</li>
+<li>Até os 4 anos, sem pipoca, castanha inteira, bala dura, marshmallow, cenoura crua em palito nem salsicha em rodela<sup><a href="#fonte-5" aria-label="Fonte 5">5</a></sup>.</li>
+<li>Balão de látex, não. Estourado, o pedaço tampa a garganta, e o risco vai até os 8 anos<sup><a href="#fonte-5" aria-label="Fonte 5">5</a></sup>. Use bolhas ou bola de meia.</li>
+<li>Pilha-botão, ímã e moeda ficam trancados. Se engolir pilha ou ímã, vá direto ao pronto-socorro.</li>
+<li>Comer sempre <span class="g">sentada</span>, nunca correndo, deitada ou no carro andando.</li>
+</ul>
+<h3>Água</h3><ul class="lista">
+<li>Um adulto por vez é o responsável, sem celular, a um braço de distância. Vale para a piscina e para o banho.</li>
+<li>Bacia, balde e piscina inflável: esvazie assim que a brincadeira acabar. A SBP pede que fiquem fora do alcance até os 5 anos<sup><a href="#fonte-28" aria-label="Fonte 28">28</a></sup>.</li>
+<li>Com o desfralde <span class="g">ela</span> vai circular mais pelo banheiro. Tampa do vaso abaixada, chão seco, produtos no alto.</li>
+<li>Boia de braço não é equipamento de segurança. Colete salva-vidas do tamanho certo, sim.</li>
+</ul>
+<h3>Sol e calor</h3><ul class="lista">
+<li>Rua antes das 10h e depois das 16h, com chapéu, sombra e roupa leve<sup><a href="#fonte-29" aria-label="Fonte 29">29</a></sup>.</li>
+<li>Protetor infantil com FPS acima de 30<sup><a href="#fonte-30" aria-label="Fonte 30">30</a></sup>, passado 20 a 30 minutos antes e de novo depois da água ou do suor<sup><a href="#fonte-29" aria-label="Fonte 29">29</a></sup>.</li>
+<li>Ofereça água o tempo todo, mesmo sem <span class="g">ela</span> pedir. Ajuda também o intestino.</li>
+<li>Nunca deixe no carro, nem por um minuto.</li>
+</ul>
+<h3>Mosquito</h3><ul class="lista">
+<li>DEET: dos 2 aos 12 anos, só com até 10%, no máximo três vezes por dia<sup><a href="#fonte-31" aria-label="Fonte 31">31</a></sup>.</li>
+<li>Icaridina: siga a idade indicada no rótulo<sup><a href="#fonte-31" aria-label="Fonte 31">31</a></sup>.</li>
+<li>Passe na sua mão e depois na pele <span class="g">dela</span>. Protetor solar primeiro, repelente por último<sup><a href="#fonte-31" aria-label="Fonte 31">31</a></sup>, com 20 a 40 minutos entre os dois<sup><a href="#fonte-32" aria-label="Fonte 32">32</a></sup>.</li>
+<li>Vire pratinhos, baldes e brinquedos que juntam água.</li>
+</ul>
+<h3>Casa</h3><ul class="lista">
+<li>Remédio, álcool e produto de limpeza trancados e no alto, nunca em garrafa de refrigerante.</li>
+<li>Cabo da panela virado para dentro e criança longe do forno.</li>
+<li>Tela nas janelas, portão na escada, móvel alto preso na parede.</li>
+<li>Casa alugada ou de parente: faça uma ronda na altura dos olhos <span class="g">dela</span> logo na chegada.</li>
+</ul>
+</article>
+
+<article class="cap" hidden id="g-pediatra" data-n="Quando falar com o pediatra" data-r="Agora, no mesmo dia ou na próxima consulta" data-i="medico" data-c="s">
+<p class="abre">Este guia traz orientação geral e não avalia a sua criança. Só quem examina consegue dizer se há prisão de ventre, infecção urinária, alteração na mordida ou atraso no desenvolvimento.</p>
+<h3>Pronto-socorro, agora</h3><ul class="lista evite">
+<li>Engoliu pilha ou ímã.</li>
+<li>Engoliu remédio ou produto de limpeza. Não provoque vômito e ligue para o <a href="tel:08007226001">0800 722 6001</a> no caminho, com a embalagem na mão.</li>
+<li>Engasgou e continua com tosse, chiado ou falta de ar. Se não consegue respirar, <a href="#engasgo">veja o que fazer</a>.</li>
+</ul>
+<h3>Médico no mesmo dia</h3><ul class="lista evite">
+<li>Mais de 8 horas sem fazer xixi.</li>
+<li>Febre com dor para urinar, ou xixi com sangue.</li>
+<li>Muita sede, muito xixi e perda de peso.</li>
+</ul>
+<h3>Marque consulta</h3><ul class="lista">
+<li><strong>Intestino:</strong> cocô duro, dor, sangue ou criança que prende<sup><a href="#fonte-14" aria-label="Fonte 14">14</a></sup>.</li>
+<li><strong>Desfralde:</strong> várias tentativas sem sucesso, nenhum sinal de prontidão aos 36 meses ou fralda de dia depois dos 48<sup><a href="#fonte-14" aria-label="Fonte 14">14</a></sup>.</li>
+<li><strong>Escapes:</strong> voltaram depois de meses <span class="g">seca</span>, sem motivo claro.</li>
+<li><strong>Chupeta:</strong> uso o dia todo perto dos 3 anos, mordida alterada ou otite de repetição.</li>
+<li><strong>Desenvolvimento:</strong> vários marcos faltando, habilidade perdida ou a sua sensação de que algo não vai bem<sup><a href="#fonte-1" aria-label="Fonte 1">1</a></sup>.</li>
+</ul>
+<h3>Leve anotado</h3><ul class="lista">
+<li>Três dias de horários de xixi, cocô e escapes. O <a href="#diario-penico">registro do Diário</a> já copia pronto.</li>
+<li>Como é o cocô: bolinhas, macio, muito mole.</li>
+<li>Palavras e frases que <span class="g">ela</span> fala. A <a href="#marcos">lista de marcos</a> também copia pronta.</li>
+<li>Em que momentos usa a chupeta.</li>
+<li>Pergunta para fazer: “precisa da triagem dos 30 meses?”.</li>
+</ul>
+</article>
+
+<article class="cap" hidden id="g-viagem" data-n="Viagem e casa dos outros" data-r="Estrada, avião, cama diferente e rotina de mala" data-i="viagem" data-c="b">
+<p class="abre">Fora de casa, a ordem do dia vale mais do que nunca: mesmo livro, mesmo bichinho, mesma frase antes de dormir. O resto pode ser diferente.</p>
+<h3>Antes de sair</h3><ul class="lista">
+<li>Conte a viagem em cinco frases, na véspera e de novo de manhã. Tem uma pronta em <a href="#historias">Histórias e versinhos</a>.</li>
+<li><a href="#mala">Arrumar a mala</a> é brincadeira: <span class="g">ela</span> escolhe três coisas e um bicho.</li>
+<li>À mão, não no porta-malas: água, fruta, muda de roupa, saco, lenço, penico portátil, dois livros e adesivos.</li>
+</ul>
+<h3>No carro</h3><ul class="lista">
+<li>De 1 a 4 anos, a lei pede cadeirinha no banco de trás, dentro do peso indicado pelo fabricante<sup><a href="#fonte-33" aria-label="Fonte 33">33</a></sup>. Vale para trajeto curto, táxi de aplicativo e carro da avó.</li>
+<li>Nunca tire da cadeirinha com o carro andando. Chorou muito? Pare num lugar seguro.</li>
+<li>Parem a cada duas horas para correr, beber água e ir ao penico.</li>
+<li>Lanche só com o carro parado: dirigindo, ninguém vê um engasgo a tempo.</li>
+</ul>
+<h3>Brincadeiras para estrada, fila e restaurante</h3>
+<p>São 12. Em Brincar, toque em “No carro ou na fila”. As que menos cansam: <a href="#bingo">Achados da estrada</a>, <a href="#dedinhos">Família dos dedos</a>, <a href="#adesivos">Trilha de adesivos</a> e <a href="#telefone">Alô, vovó!</a>.</p>
+<h3>No avião</h3>
+<p>Na subida e na descida, ofereça água ou algo para mastigar com calma: engolir alivia a pressão no ouvido.</p>
+<h3>Na casa dos outros</h3><ul class="lista">
+<li>Ronda na chegada, na altura dos olhos <span class="g">dela</span>: piscina, escada, tomada, produto embaixo da pia, remédio na bolsa da visita, cachorro.</li>
+<li>Combine com os adultos quem está olhando a água. “Todo mundo” quer dizer ninguém.</li>
+<li>Monte o canto de dormir antes de a noite chegar, com o cheiro de casa: a fronha <span class="g">dela</span>.</li>
+</ul>
+<h3>E o penico? E a chupeta?</h3>
+<p>Viagem não é hora de começar etapa nova. Mantenha a que já está firme e siga na volta. Fralda no trajeto longo não estraga nada, desde que você explique.</p>
+</article>
+
+<article class="cap" hidden id="g-historias" data-n="Histórias e versinhos" data-r="Oito histórias de cinco frases, com o nome ~dela, e seis versinhos" data-i="historia" data-c="y">
+<p class="abre">Histórias curtas para contar sem livro, no penico, no carro ou no escuro. Se você pôs o nome nos ajustes, ele já aparece aqui. Conte igual três noites seguidas: é a repetição que acalma.</p>
+<div id="lista-historias"></div>
+<h3>Versinhos para inventar melodia</h3>
+<p>Cabem em qualquer música que vocês já cantem. Escolha um para cada hora do dia e não troque.</p>
+<div id="lista-versos"></div>
+</article>
+
+<article class="cap" hidden id="g-volta" data-n="A última semana antes da escola" data-r="Sono, conversa, mochila e primeiros dias" data-i="volta" data-c="s">
+<p class="abre">Uma semana basta para voltar ao ritmo, se o sono começar primeiro.</p>
+<div class="provas">
+<section><h3>Sono</h3><p>Adiante a hora de dormir e a de acordar uns 15 minutos por dia, até chegar ao horário da escola.</p></section>
+<section><h3>Conversa com a escola</h3><p>Conte em que etapa do penico <span class="g">ela</span> está, que palavras usa, de quanto em quanto tempo vai e se a chupeta acabou. Peça a mesma reação aos escapes. O Diário monta esse resumo para você copiar.</p></section>
+<section><h3>Mochila</h3><p>Três trocas completas, saco para roupa molhada, um calçado reserva que possa molhar e o bichinho da soneca.</p></section>
+<section><h3>Aquecimento</h3><p>Passem na frente da escola, digam o nome da professora, olhem o <a href="#album">Álbum das férias</a>. <span class="g">Ela</span> vai querer contar.</p></section>
+<section><h3>Primeiros dias</h3><p>Espere mais escapes e mais colo. Não comece outra mudança: trocar ou iniciar escola está na lista de momentos ruins para isso<sup><a href="#fonte-15" aria-label="Fonte 15">15</a></sup>.</p></section>
+<section><h3>Voltou de fralda?</h3><p>Tudo bem. Combine com a escola e retome quando a adaptação passar.</p></section>
+</div>
+</article>
+
+<article class="cap" hidden id="g-livros" data-n="Livros, músicas e materiais" data-r="O que ler, o que cantar e a caixa das férias" data-i="livros" data-c="y">
+<h3>Para dar tchau à chupeta</h3><ul class="lista">
+<li>O balde das chupetas, de Bia Hetzel e Mariana Massarani</li>
+<li>A chupeta de Nina, de Christine Naumann-Villemin</li>
+<li>Tchau, chupeta, de Taciana Barros, Edgard Scandurra, Arnaldo Antunes e Antonio Pinto</li>
+<li>Pipo, o troca-chupetas, de Tatiana Sotero e Jarbas Domingos</li>
+</ul><p>Da seleção da Catraca Livre<sup><a href="#fonte-34" aria-label="Fonte 34">34</a></sup>. Alguns podem estar esgotados: procure na biblioteca ou em sebo.</p>
+<h3>Para falar de penico</h3><ul class="lista">
+<li>O que tem dentro da sua fralda?, de Guido van Genechten</li>
+<li>Cocô no trono, de Benoît Charlat</li>
+</ul>
+<h3>Para repetir toda noite</h3><ul class="lista">
+<li>Uma lagarta muito comilona, de Eric Carle</li>
+<li>Da cabeça aos pés, de Eric Carle</li>
+<li>A casa sonolenta, de Audrey Wood</li>
+</ul>
+<h3>Cantigas com gesto</h3>
+<p class="nuvem"><span>A dona aranha</span><span>Cabeça, ombro, joelho e pé</span><span>O sapo não lava o pé</span><span>Borboletinha</span><span>Seu Lobato</span><span>Ciranda, cirandinha</span><span>Se você está contente</span></p>
+<h3>Caixa das férias</h3><p>Com isto dá para fazer quase tudo. Marque o que já tem.</p>
+<div class="sin"><div><label class="ck"><input type="checkbox" data-k="m-0-0"><span>Papel pardo e revistas velhas</span></label><label class="ck"><input type="checkbox" data-k="m-0-1"><span>Fita crepe e fita larga</span></label><label class="ck"><input type="checkbox" data-k="m-0-2"><span>Giz de cera grosso</span></label><label class="ck"><input type="checkbox" data-k="m-0-3"><span>Giz de lousa grosso</span></label><label class="ck"><input type="checkbox" data-k="m-0-4"><span>Cola em bastão</span></label><label class="ck"><input type="checkbox" data-k="m-0-5"><span>Pincel largo</span></label></div>
+<div><label class="ck"><input type="checkbox" data-k="m-1-0"><span>Corante alimentício</span></label><label class="ck"><input type="checkbox" data-k="m-1-1"><span>Amido de milho, farinha e sal</span></label><label class="ck"><input type="checkbox" data-k="m-1-2"><span>Detergente neutro e aro de bolha</span></label><label class="ck"><input type="checkbox" data-k="m-1-3"><span>Bacia rasa, copos e funil</span></label><label class="ck"><input type="checkbox" data-k="m-1-4"><span>Duas esponjas</span></label><label class="ck"><input type="checkbox" data-k="m-1-5"><span>Forma de picolé</span></label></div>
+<div><label class="ck"><input type="checkbox" data-k="m-2-0"><span>Bola leve</span></label><label class="ck"><input type="checkbox" data-k="m-2-1"><span>Caixas de papelão</span></label><label class="ck"><input type="checkbox" data-k="m-2-2"><span>6 garrafas PET</span></label><label class="ck"><input type="checkbox" data-k="m-2-3"><span>Meias velhas</span></label><label class="ck"><input type="checkbox" data-k="m-2-4"><span>Lençol e lanterna</span></label><label class="ck"><input type="checkbox" data-k="m-2-5"><span>Boneco que possa molhar</span></label></div></div>
+</article>
+
+<article class="cap" hidden id="g-fontes" data-n="Fontes" data-r="De onde veio cada informação" data-i="fontes" data-c="b">
+<p class="abre">Consultadas em 17 e 21 de dezembro de 2026. As brincadeiras e as receitas são práticas comuns de educação infantil, adaptadas para 2 anos e meio. Onde não há número, a orientação é prática comum de cuidado infantil e não saiu destas páginas.</p>
+<ol class="fts"><li id="fonte-1">CDC, Estados Unidos. <a href="https://www.cdc.gov/act-early/milestones/30-months.html" target="_blank" rel="noopener">Milestones by 30 months</a></li>
+<li id="fonte-2">Sociedade Brasileira de Pediatria. <a href="https://www.sbp.com.br/sociedade-brasileira-de-pediatria-atualiza-orientacoes-para-criancas-e-adolescentes-na-era-digital/" target="_blank" rel="noopener">Orientações para crianças e adolescentes na era digital (2024)</a></li>
+<li id="fonte-3">Grupo Hospitalar Conceição. <a href="https://escolaghc.ghc.com.br/natsghc/Aten%C3%A7%C3%A3o%20%C3%A0%20Sa%C3%BAde%20da%20Crian%C3%A7a%200-12%20anos%202023.pdf" target="_blank" rel="noopener">Atenção à saúde da criança de 0 a 12 anos (2023)</a></li>
+<li id="fonte-4">Dauch e colegas, Infant Behavior and Development, 2018. <a href="https://pubmed.ncbi.nlm.nih.gov/29190457/" target="_blank" rel="noopener">The influence of the number of toys in the environment on toddlers’ play</a></li>
+<li id="fonte-5">Academia Americana de Pediatria, HealthyChildren. <a href="https://www.healthychildren.org/English/health-issues/injuries-emergencies/Pages/Choking-Prevention.aspx" target="_blank" rel="noopener">Choking prevention</a></li>
+<li id="fonte-6">Academia Americana de Pediatria, 2018. <a href="https://www.healthychildren.org/English/news/Pages/healthier-children-play-according-to-the-aap.aspx" target="_blank" rel="noopener">The power of play</a></li>
+<li id="fonte-7">Gilkerson e colegas, Pediatrics, 2018. <a href="https://pubmed.ncbi.nlm.nih.gov/30201624/" target="_blank" rel="noopener">Language experience in the second year of life and language outcomes in late childhood</a></li>
+<li id="fonte-8">Levine e colegas, 2010, e Gunderson e Levine, 2011. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3177161" target="_blank" rel="noopener">Some types of parent number talk count more than others</a></li>
+<li id="fonte-9">Mol e colegas, 2008. <a href="https://scholarlypublications.universiteitleiden.nl/access/item%3A2899524/view" target="_blank" rel="noopener">Added value of dialogic parent-child book readings: a meta-analysis</a></li>
+<li id="fonte-10">Noble e colegas, 2020. <a href="https://pubs.asha.org/doi/10.1044/2020_JSLHR-19-00288" target="_blank" rel="noopener">Ensaio com leitura interativa em crianças de 2 anos e meio a 3</a></li>
+<li id="fonte-11">Christakis e colegas, 2007. <a href="https://www.eurekalert.org/news-releases/739332" target="_blank" rel="noopener">Effect of block play on language acquisition and attention in toddlers</a></li>
+<li id="fonte-12">Ministério da Educação. <a href="http://basenacionalcomum.mec.gov.br/images/BNCC_EI_EF_110518_versaofinal_site.pdf" target="_blank" rel="noopener">Base Nacional Comum Curricular, versão final (2018)</a></li>
+<li id="fonte-13">CDC, Estados Unidos. <a href="https://www.cdc.gov/act-early/milestones/index.html" target="_blank" rel="noopener">Learn the Signs. Act Early: marcos e triagem</a></li>
+<li id="fonte-14">Sociedade Brasileira de Pediatria e Sociedade Brasileira de Urologia. <a href="https://www.sbp.com.br/fileadmin/user_upload/22076c-MO_-_Treinamento_Esfincteriano.pdf" target="_blank" rel="noopener">Treinamento esfincteriano: manual de orientação (2019)</a></li>
+<li id="fonte-15">Zero to Three. <a href="https://www.zerotothree.org/resource/all-about-learning-to-use-the-toilet/" target="_blank" rel="noopener">Potty training: learning to use the toilet</a></li>
+<li id="fonte-16">Academia Americana de Odontopediatria. <a href="https://www.aapd.org/research/oral-health-policies--recommendations/p_pacifiers.pdf/" target="_blank" rel="noopener">Policy on pacifiers (revisão de 2024)</a></li>
+<li id="fonte-17">USP, e-Disciplinas. <a href="https://edisciplinas.usp.br/mod/resource/view.php?id=2949293" target="_blank" rel="noopener">Uso de chupeta, com a posição da Associação Brasileira de Odontopediatria e do Ministério da Saúde</a></li>
+<li id="fonte-18">Sociedade Brasileira de Pediatria. <a href="https://www.sbp.com.br/pediatria-para-familias/primeira-infancia/uso-de-chupeta-os-pros-e-os-contras/" target="_blank" rel="noopener">Uso de chupeta: os prós e os contras (2023)</a></li>
+<li id="fonte-19">Banner Health. <a href="https://bannerhealth.com/healthcareblog/advise-me/bye-bye-pacifier-when-and-how-to-stop" target="_blank" rel="noopener">Bye-bye pacifier: when and how to stop</a></li>
+<li id="fonte-20">Cleveland Clinic. <a href="https://health.clevelandclinic.org/tips-to-wean-your-baby-from-pacifiers" target="_blank" rel="noopener">When should kids stop using pacifiers?</a></li>
+<li id="fonte-21">Academia Americana de Pediatria, HealthyChildren. <a href="https://www.healthychildren.org/English/ages-stages/toddler/toilet-training/Pages/The-Right-Age-to-Toilet-Train.aspx" target="_blank" rel="noopener">The right age to toilet train</a></li>
+<li id="fonte-22">Sociedade Brasileira de Pediatria. <a href="https://www.sbp.com.br/pediatria-para-familias/cuidados-com-a-saude/enurese-xixi-na-cama/" target="_blank" rel="noopener">Enurese: xixi na cama (2023)</a></li>
+<li id="fonte-23">Sociedade Brasileira de Pediatria. <a href="https://www.sbp.com.br/?p=14537" target="_blank" rel="noopener">Página sobre treinamento esfincteriano</a></li>
+<li id="fonte-24">Sociedade Brasileira de Salvamento Aquático. <a href="https://cb.es.gov.br/Media/CBMES/PDF%27s/CEIB/Guarda%20Vidas/AFOGAMENTOS_Boletim_Brasil_2025.pdf" target="_blank" rel="noopener">Boletim Brasil 2025, com dados de 2023</a></li>
+<li id="fonte-25">Folha de Pernambuco. <a href="https://www.folhape.com.br/noticia/amp/462402/pediatras-alertam-para-riscos-de-piscinas-inflaveis/" target="_blank" rel="noopener">Pediatras alertam para riscos de piscinas infláveis, com nota da SBP</a></li>
+<li id="fonte-26">Agência Brasil, outubro de 2025. <a href="https://agenciabrasil.ebc.com.br/saude/noticia/2025-10/associacao-muda-tecnicas-de-desengasgo-em-bebes-criancas-e-adultos" target="_blank" rel="noopener">Técnicas de desengasgo mudam em bebês, crianças e adultos (American Heart Association)</a></li>
+<li id="fonte-27">Manual MSD. <a href="https://www.msdmanuals.com/pt-br/profissional/medicina-de-cuidados-cr%C3%ADticos/como-fazer-procedimentos-b%C3%A1sicos-para-as-vias-respirat%C3%B3rias/como-fazer-a-manobra-de-heimlich-em-adultos-ou-crian%C3%A7as-conscientes" target="_blank" rel="noopener">Compressões abdominais e golpes nas costas em adultos ou crianças conscientes</a></li>
+<li id="fonte-28">Portal Afya. <a href="https://portal.afya.com.br/pediatria/verao-chegando-como-prevenir-afogamento-das-criancas" target="_blank" rel="noopener">Verão chegando: como prevenir afogamento das crianças, com recomendações da SBP</a></li>
+<li id="fonte-29">Sociedade Brasileira de Pediatria. <a href="https://www.sbp.com.br/fotoprotecao-na-crianca/" target="_blank" rel="noopener">Fotoproteção na criança</a></li>
+<li id="fonte-30">Sociedade Brasileira de Pediatria, 2024. <a href="https://www.sbp.com.br/pediatria-para-familias/cuidados-com-a-saude/uso-da-vitamina-d-e-fotoprotecao-ainda-se-indica-banho-de-sol-em-lactentes/" target="_blank" rel="noopener">Uso da vitamina D e fotoproteção</a></li>
+<li id="fonte-31">Anvisa, via Jornal do Brasil. <a href="https://www.jb.com.br/editorias/2026/12/06/repelente-para-crianca-verao-idade-anvisa.html" target="_blank" rel="noopener">Repelente para criança no verão: regras por idade (6 de dezembro de 2026)</a></li>
+<li id="fonte-32">Sociedade Brasileira de Pediatria. <a href="https://www.sbp.com.br/fileadmin/user_upload/2012/12/Repelentes-2015.pdf" target="_blank" rel="noopener">Repelentes (2015)</a></li>
+<li id="fonte-33">Portal do Trânsito, 2026. <a href="https://www.portaldotransito.com.br/noticias/mobilidade-e-tecnologia/seguranca/seu-filho-ja-pode-trocar-de-cadeirinha-pela-idade-por-seguranca-talvez-seja-melhor-esperar/" target="_blank" rel="noopener">Quando trocar de cadeirinha, com as regras do Contran</a></li>
+<li id="fonte-34">Catraca Livre. <a href="https://catracalivre.com.br/educacao/livros-largar-a-chupeta/" target="_blank" rel="noopener">Livros para ajudar os pequenos a largar a chupeta</a></li>
+</ol>
+</article>
+
+  <p class="acoes" style="margin-top:36px"><a class="bt dois" id="g-prox" href="#rotina"></a></p></div></div>
+</section>
+
+<!-- DIÁRIO -->
+<section id="v-diario" hidden>
+  <div class="band eva f-v"><h1>Diário das férias</h1><p id="d-conta"></p><div class="barra" id="d-barra" style="background:rgba(255,255,255,.28)"><i style="width:0;background:#ffcf24"></i></div></div>
+  <div class="band sec" style="padding-top:12px"><h2>Álbum de figurinhas</h2><div class="album" id="album"></div></div>
+  <div class="band sec"><h2>Últimas brincadeiras</h2><div id="ultimas"></div></div>
+  <div class="band sec"><h2>O que mais apareceu</h2><div id="equilibrio"></div></div>
+  <div class="band sec" id="diario-penico"><h2>Penico</h2><p id="pen-conv"></p><div class="trio" role="group" aria-label="Registrar no penico" id="pen-bt"></div><div id="pen-graf"></div><div id="pen-hoje"></div><div class="acoes" id="pen-copia" hidden><button type="button" class="bt dois" data-cp="penico">Copiar para o pediatra</button></div></div>
+  <div class="band sec" id="diario-noites"><h2>Noites sem chupeta</h2><p>Toque numa noite para marcar: uma vez, dormiu sem; duas, usou; três, limpa.</p><div class="noites" id="noites"></div><p class="meta" id="noites-n"></p></div>
+  <div class="band sec"><h2>Resumo para a escola</h2><p>Junta as preferidas, as frases anotadas e em que pé estão o penico e a chupeta.</p><div class="acoes"><button type="button" class="bt" data-cp="escola">Copiar o resumo</button></div></div>
+  <div class="band sec"><h2>Onde fica salvo</h2><p class="modo">Salvo só neste aparelho.</p><p>Apagar o ícone ou trocar de celular apaga o diário. Guarde uma cópia de vez em quando, no app Arquivos ou numa conversa do WhatsApp.</p><div class="acoes"><button type="button" class="bt dois" data-copia-app>Guardar cópia</button><label class="bt dois arq">Trazer cópia<input type="file" accept="application/json,.json,text/plain" data-traz aria-label="Trazer cópia"></label></div><p class="meta quando-copia"></p></div>
+</section>
+</main>
+
+<nav class="abas" aria-label="Principal"><span class="marca">Férias aos 2 anos e meio</span>
+  <a href="#hoje"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="5"/><path d="M11 1h2v4h-2zM11 19h2v4h-2zM1 11h4v2H1zM19 11h4v2h-4zM3.500 4.900l1.400-1.400 2.800 2.800-1.400 1.400zM16.300 17.700l1.400-1.400 2.800 2.800-1.400 1.400zM3.500 19.100l2.800-2.800 1.400 1.400-2.800 2.800zM16.300 6.300l2.800-2.800 1.400 1.400-2.800 2.800z"/></svg>Hoje</a>
+  <a href="#brincar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.500 17.500 11h-11Z"/><rect x="2" y="13" width="9" height="9" rx="1.600"/><circle cx="17.500" cy="17.500" r="4.700"/></svg>Brincar</a>
+  <a href="#plano"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M6 1h2.500v2.500h7V1H18v2.500h2A2 2 0 0 1 22 5.500V20a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5.500a2 2 0 0 1 2-2h2ZM4.500 9.500V19.500h15V9.500ZM7 12h4v4H7Z"/></svg>Plano</a>
+  <a href="#guia"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 4.500C5.500 3 8.500 3.200 11.200 5v15.500C8.500 18.800 5.500 18.600 2 20ZM22 4.500C18.500 3 15.500 3.200 12.800 5v15.500c2.700-1.700 5.700-1.900 9.200-.5Z"/></svg>Guia</a>
+  <a href="#diario"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M5 2h14a2 2 0 0 1 2 2v16a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2Zm7 3.500-1.900 4.100-4.400.5 3.300 3-.9 4.400 3.900-2.200 3.900 2.200-.9-4.400 3.300-3-4.400-.5Z"/></svg>Diário</a>
+</nav>
+
+<dialog id="ficha" aria-labelledby="ficha-t"><button type="button" class="fecha" aria-label="Fechar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button><div id="ficha-c"></div></dialog>
+
+<dialog id="escolha" aria-labelledby="ec-t"><button type="button" class="fecha" aria-label="Fechar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button><div class="ec"><h2 id="ec-t" tabindex="-1">Qual você quer?</h2><div class="ed" id="ed"></div><div class="acoes" style="justify-content:center"><button type="button" class="bt dois" id="outras">Outras duas</button></div></div></dialog>
+
+<dialog id="ajustes" aria-labelledby="a-t"><button type="button" class="fecha" aria-label="Fechar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button><div class="fc"><h2 id="a-t" tabindex="-1">Ajustes</h2>
+  <div class="campo"><label for="a-nome">Nome ou apelido</label><input id="a-nome" maxlength="24" autocomplete="off" placeholder="Opcional"><small>Aparece nas histórias e nos textos que você copia.</small></div>
+  <div class="campo"><span id="a-gl">Escrever como</span><div class="seg" role="group" aria-labelledby="a-gl"><button type="button" data-g="f">ela</button><button type="button" data-g="m">ele</button></div></div>
+  <div class="campo"><span id="a-al">O dia começa às</span><div class="passo" role="group" aria-labelledby="a-al"><button type="button" data-ac="-0.5" aria-label="Meia hora mais cedo">–</button><output id="a-acorda" aria-live="polite"></output><button type="button" data-ac="0.5" aria-label="Meia hora mais tarde">+</button></div><small>Soneca, banho e hora de dormir andam junto.</small></div>
+  <div class="campo"><label for="a-ini">Primeiro dia de férias</label><input type="date" id="a-ini"></div>
+  <div class="campo"><label for="a-volta">Volta às aulas</label><input type="date" id="a-volta"><small>A data muda de escola para escola. Confira na agenda ou no grupo da turma.</small></div>
+  <div class="campo"><span id="a-fl">Vamos trabalhar</span><div class="seg" id="a-foco" role="group" aria-labelledby="a-fl"><button type="button" data-foco="penico">Penico</button><button type="button" data-foco="chupeta">Chupeta</button><button type="button" data-foco="nada">Só brincar</button></div></div>
+  <div class="campo"><span>Onde fica salvo</span><p class="modo">Salvo só neste aparelho.</p></div>
+  <div class="campo"><span>Cópia de segurança</span><div class="acoes"><button type="button" class="bt dois" data-copia-app>Guardar cópia</button><label class="bt dois arq">Trazer cópia<input type="file" accept="application/json,.json,text/plain" data-traz aria-label="Trazer cópia"></label></div><small><span class="quando-copia"></span> Trazer a cópia de outro celular junta os dois diários, sem apagar nada.</small></div>
+  <div class="acoes"><button type="button" class="bt" onclick="this.closest('dialog').close()">Pronto</button><button type="button" class="bt tres" id="zera">Apagar tudo e recomeçar</button></div></div></dialog>
+
+<dialog id="cola" aria-labelledby="cola-h"><button type="button" class="fecha" aria-label="Fechar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button><div class="fc"><h2 id="cola-h" tabindex="-1">Copie daqui</h2><p>Segure o texto, escolha “Selecionar tudo” e copie.</p><textarea id="cola-t" readonly style="min-height:46vh" aria-label="Texto para copiar"></textarea></div></dialog>
+
+<div id="aviso" role="status" hidden></div>
+<!--CODIGO-->
+</body>
+</html>
