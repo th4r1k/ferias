@@ -17,6 +17,21 @@ No próprio celular: `localStorage`, com uma segunda cópia no IndexedDB. Apagar
 
 Em Ajustes, **Guardar cópia** gera um arquivo `.json`, e **Trazer cópia** junta esse arquivo com o que já estiver no app. Vale a marcação mais recente de cada item, então dá para juntar os diários de dois celulares.
 
+## Em inglês
+
+A versão em inglês fica em https://th4r1k.github.io/en/ferias/ e usa os textos de `fonte/en/`. Ela divide o diário com a versão em português, no mesmo aparelho. Para refazer, com o repositório do site ao lado deste:
+
+```
+python3 fonte/monta.py --en ../th4r1k.github.io/en/ferias
+```
+
+| Arquivo em `fonte/en/` | O que tem |
+|---|---|
+| `brincadeiras.js`, `index.html` | Os mesmos textos, em inglês |
+| `trocas.py` | As frases que mudam no `app.js` e no `casca.js` |
+
+Mudou um texto em português? Mude também o par dele em `fonte/en/`. O programa avisa quando uma frase do `trocas.py` não existe mais.
+
 ## Hospedar
 
 São arquivos estáticos. Qualquer hospedagem com HTTPS serve, inclusive numa subpasta. No GitHub Pages: Settings, Pages, branch `main`, pasta `/ (root)`.

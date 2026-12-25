@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Holidays at two and a half</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'unsafe-inline'; style-src 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self'; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="description" content="Activities for the day, a holiday plan, a guide and a diary for anyone looking after a child of two and a half.">
+<meta name="robots" content="noindex">
+<meta name="format-detection" content="telephone=no">
+<meta name="theme-color" id="tema" content="#ffcf24">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Holidays">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icone-180.png">
+<link rel="icon" type="image/png" href="icone-192.png">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="gabarito.woff2">
+<link rel="preload" as="font" type="font/woff2" crossorigin href="atkinson.woff2">
+<script>if (navigator.standalone === true || matchMedia('(display-mode: standalone)').matches) document.documentElement.classList.add('inst');</script>
+<!--ESTILO-->
+</head>
+<body>
+<div class="teto" id="teto" aria-hidden="true"></div>
+<main>
+
+<!-- HOJE -->
+<section id="v-hoje">
+  <div class="band" id="instala" hidden><div class="painel"><h2 id="instala-t">Install it on your iPhone</h2>
+    <p>Once installed, it opens from its icon, in full screen and even without internet.</p>
+    <button type="button" class="bt" id="bt-instala" hidden>Install</button>
+    <div id="passos-ios" hidden><ol class="pi">
+      <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V3M8 6.500 12 2.500l4 4M7 10H5.500v11h13V10H17"/></svg><span>In Safari, tap <b>Share</b>.<small>Can’t see it? First open the page menu, next to the address.</small></span></li>
+      <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.500" y="3.500" width="17" height="17" rx="4"/><path d="M12 8v8M8 12h8"/></svg><span>Scroll the list and tap <b>Add to Home Screen</b>.<small>No such option? The page opened inside another app. Copy the address and paste it in Safari.</small></span></li>
+      <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="7" width="20" height="10" rx="5"/><circle cx="17" cy="12" r="2.600"/></svg><span>Leave <b>Open as Web App</b> on and tap <b>Add</b>.</span></li></ol>
+      <p style="margin-top:14px"><b>Open it from the icon before marking anything</b>, with internet the first time. What you mark here in Safari doesn’t carry over to the app.</p>
+      <div class="acoes" style="margin-top:12px"><button type="button" class="bt dois" id="bt-endereco">Copy the address</button></div></div>
+  </div></div>
+  <div class="band eva f-y">
+    <div class="cabo"><div><h1 id="h-dia">Holidays at two and&nbsp;a&nbsp;half</h1><p id="h-sub">Two activities a day, a routine and two plans without a fight: pacifier and potty.</p></div>
+      <button type="button" class="icone abre-ajustes" aria-label="Settings"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10.3 2h3.4l.5 2.6 1.9.8 2.2-1.5 2.4 2.4-1.5 2.2.8 1.9 2.6.5v3.4l-2.6.5-.8 1.9 1.5 2.2-2.4 2.4-2.2-1.5-1.9.8-.5 2.6h-3.4l-.5-2.6-1.9-.8-2.2 1.5-2.4-2.4 1.5-2.2-.8-1.9L1.4 13.700V10.300l2.6-.5.8-1.900L3.300 5.700l2.400-2.400 2.200 1.500 1.900-.8ZM12 8.200a3.800 3.800 0 1 0 0 7.600 3.800 3.800 0 0 0 0-7.600Z"/></svg></button></div>
+    <div class="dia" id="dia" data-l="alto"></div>
+    <div class="momento" id="momento"></div>
+  </div>
+  <div class="band sec" id="comeco" hidden><h2>Make it yours</h2><p>Name, she or he, wake-up time and the date school starts again. It takes a minute, and the plan, the texts and the stories adjust.</p><div class="acoes"><button type="button" class="bt abre-ajustes">Set it up now</button><button type="button" class="bt tres" id="comeco-nao">Not now</button></div></div>
+  <div class="band sec"><h2>I need an idea now</h2><div class="chips" id="chips-hoje" role="group" aria-label="How things are there"></div><div class="ideia" id="ideia"></div></div>
+  <div class="band sec" id="amanha"></div>
+  <div class="band sec foco" id="foco"></div>
+  <div class="band eva f-s" style="margin-top:26px"><h2>Who has <span class="g">her</span> today?</h2><p>Send the day, ready to use, to grandma, the babysitter or whoever is at home: both activities with materials and safety notes, the schedule and what to do in an emergency.</p><div class="acoes"><button type="button" class="bt" data-cp="dia">Copy the day</button><a class="bt dois" id="wa-dia" target="_blank" rel="noopener" href="https://wa.me/">Send on WhatsApp</a></div></div>
+  <div class="band sec"><h2 class="so">Tip of the day</h2><p class="dica" id="dica"></p></div>
+  <p class="band sec idioma"><a href="/ferias/" hreflang="pt-BR" lang="pt-BR">Português</a></p>
+</section>
+
+<!-- BRINCAR -->
+<section id="v-brincar" hidden>
+  <div class="band eva f-b"><h1>84 activities with what you already have at home</h1>
+    <label class="busca"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.500" cy="10.500" r="7"/><path d="M16 16l5.500 5.500"/></svg><span class="so">Search for an activity or a material</span><input type="search" id="busca" placeholder="Search: box, water, sock" autocomplete="off"></label>
+    <div class="chips" id="chips-fil" role="group" aria-label="Situation"></div>
+    <div class="chips" id="chips-area" role="group" aria-label="Field of experience"></div>
+    <div class="linha"><button type="button" class="bt" id="sorteia">Pick one at random</button><output id="conta" aria-live="polite"></output><button type="button" class="bt tres" id="limpa" hidden>Clear filters</button></div></div>
+  <div class="band" style="padding-top:6px"><p><strong>The roll test:</strong> if a piece fits through a toilet paper roll, it is too small for this age.</p><div id="lista-brincar"></div></div>
+</section>
+
+<!-- PLANO -->
+<section id="v-plano" hidden>
+  <div class="band eva f-s"><h1>Holiday plan</h1><p id="p-sub"></p><div class="barra" id="p-barra"><i style="width:0"></i></div><p id="p-conta"></p><div class="acoes"><button type="button" class="bt dois abre-ajustes">Change dates</button></div></div>
+  <div class="band" style="padding-top:8px"><p>Tap an activity to see how it works or to swap it for another. Did the plan fall apart? Carry on from the day you are on.</p><div id="semanas"></div></div>
+</section>
+
+<!-- GUIA -->
+<section id="v-guia" hidden>
+  <div id="g-capas"><div class="band eva f-y"><h1>Guide</h1><p>What is behind the activities, and what helps on the days when nothing works.</p></div><div class="band" style="padding-top:8px"><nav class="capas" id="capas" aria-label="Chapters"></nav></div></div>
+  <div id="g-cap" hidden><div class="band eva f-b" id="g-faixa"><a class="volta" href="#guia">‹ All chapters</a><div class="tit"><h1 id="g-tit"></h1><span id="g-ic"></span></div></div>
+  <div class="band">
+<article class="cap" hidden id="g-rotina" data-n="Routine and how to play" data-r="A predictable day, few toys, screens in measure" data-i="relogio" data-c="b">
+<p class="abre">The order matters, not the clock. Small children can’t tell time, but they know that nap comes after lunch. The Today screen already shows that order in pictures: look together for where the little car is.</p>
+<div class="nums"><p><b>11 to 14 h</b>of sleep a day, counting the nap<sup><a href="#fonte-1" aria-label="Source 1">1</a></sup></p><p><b>up to 1 h</b>of screen a day, with an adult alongside<sup><a href="#fonte-1" aria-label="Source 1">1</a></sup><sup><a href="#fonte-2" aria-label="Source 2">2</a></sup></p><p><b>3 h</b>of moving around, added up over the whole day<sup><a href="#fonte-3" aria-label="Source 3">3</a></sup></p></div>
+<h3>A sample day</h3>
+<p>The times follow the wake-up time in the settings. Alternate an activity that burns energy with one that calms.</p>
+<div id="modelo-dia"></div>
+<h3>What makes play work</h3>
+<ul class="lista">
+<li><strong>Few toys in sight.</strong> Put half away and swap every week. In a study of children from 18 to 30 months, with 4 toys instead of 16 they played longer with each one, and in more ways<sup><a href="#fonte-4" aria-label="Source 4">4</a></sup>.</li>
+<li><strong>Two options, not ten.</strong> “Play dough or a book?” gives the pleasure of choosing without getting stuck. That is what the “<span class="g">She</span> chooses” button is for, on the Today screen.</li>
+<li><strong>Repeating is learning.</strong> If <span class="g">she</span> asks for the same thing five days in a row, it is working.</li>
+<li><strong>Narrate more, test less.</strong> “You put the blue one on top” teaches more than asking about colors all the time.</li>
+<li><strong>Start together and slip away slowly.</strong> A few minutes of full attention at the start usually buy <span class="g">her</span> some time playing alone afterward.</li>
+<li><strong>Give a warning before changing.</strong> “Two more slides, and then we wash our hands.”</li>
+<li><strong>Alternate lively and calm.</strong> Running before the table, a book before the nap.</li>
+<li><strong>Leave empty time.</strong> Free play, with no adult proposing anything, is learning too.</li>
+</ul>
+<h3>Do I need to teach letters and numbers?</h3>
+<p>Not with paper and pencil. Counting steps, spotting the first letter of <span class="g" data-m="his">her</span> name on a sign, singing and hearing a story every day: that is studying at this age.</p>
+<h3>Rainy day, hard day</h3>
+<p>An off-schedule bath fixes half of the bad afternoons. The other half is fixed by a big cardboard box, a flashlight or a real job, like washing potatoes. If nothing works, go outside for fifteen minutes, even if it is just to the corner.</p>
+<h3>When the adult has no energy left</h3>
+<p>There are 29 activities you can do from the couch or the floor. In Play, tap “Adult on the couch.” The <a href="#costas">Road on your back</a> is the champion: you lie on your tummy and become the track.</p>
+<h3>An older child at home</h3>
+<p>Give the older child the role of helper: holding the flashlight, doing the puppet’s voice, counting the points. And agree that toys with small parts live on the high table. Many choking accidents involve something an older sibling offered<sup><a href="#fonte-5" aria-label="Source 5">5</a></sup>.</p>
+<h3>When screens come in</h3>
+<ul class="lista">
+<li>Up to one hour a day, with an adult alongside, is the limit set by the Brazilian Society of Pediatrics (SBP) for ages 2 to 5<sup><a href="#fonte-2" aria-label="Source 2">2</a></sup>.</li>
+<li>Not at the table at mealtimes<sup><a href="#fonte-1" aria-label="Source 1">1</a></sup>.</li>
+<li>Choose a short program, with a story that ends. Turn it off at the end of the episode, not in the middle.</li>
+<li>Watch together and talk about it afterward: “why was the dog sad?”</li>
+</ul>
+</article>
+
+<article class="cap" hidden id="g-aprender" data-n="Why playing teaches" data-r="What the studies show, with the limits of each one" data-i="aprender" data-c="y">
+<p class="abre">American pediatricians go as far as recommending that doctors “prescribe” play: playing with parents and other children trains language, self-control and getting along<sup><a href="#fonte-6" aria-label="Source 6">6</a></sup>. Here is what is most useful for this age, and how far each study goes.</p>
+<div class="provas">
+<section><h3>Back-and-forth conversation</h3><p>Researchers recorded whole days in the lives of 146 small children. Between 18 and 24 months, those who took more conversational turns with adults did better on language and IQ tests ten years later<sup><a href="#fonte-7" aria-label="Source 7">7</a></sup>.</p><p class="faz"><b>At home:</b> ask, wait five seconds and respond to what <span class="g">she</span> said. Babble counts, gestures count.</p><p class="lim">It shows a strong link, not proof of cause.</p></section>
+<section><h3>Fewer toys in sight</h3><p>With 4 toys in the room instead of 16, 36 children from 18 to 30 months switched toys less, stayed longer with each one and invented more uses<sup><a href="#fonte-4" aria-label="Source 4">4</a></sup>.</p><p class="faz"><b>At home:</b> one box open, another put away, swap on Sunday.</p><p class="lim">A small study, in 15-minute sessions.</p></section>
+<section><h3>Counting what is in front of you</h3><p>Children who heard more numbers at home between 14 and 30 months understood quantity better near age 4. What helped most was counting things they could see<sup><a href="#fonte-8" aria-label="Source 8">8</a></sup>.</p><p class="faz"><b>At home:</b> “three bananas: one, two, three,” pointing to each one.</p><p class="lim">It followed 44 families.</p></section>
+<section><h3>Books with conversation</h3><p>Putting 16 studies together, reading while asking questions increased spoken vocabulary, and more so at 2 and 3 years than at 4 and 5<sup><a href="#fonte-9" aria-label="Source 9">9</a></sup>. But a trial with 150 children from 2 and a half to 3 found no advantage over simply reading together<sup><a href="#fonte-10" aria-label="Source 10">10</a></sup>.</p><p class="faz"><b>At home:</b> read every day. Questions help; perfect technique isn’t needed.</p><p class="lim">The studies don’t agree on the size of the effect.</p></section>
+<section><h3>Building blocks</h3><p>Families with children from 1 and a half to 2 and a half were given blocks and ideas for using them. Six months later, language was better among those with lower incomes<sup><a href="#fonte-11" aria-label="Source 11">11</a></sup>.</p><p class="faz"><b>At home:</b> boxes, tubs and paper rolls will do. See <a href="#torre">Tower and topple</a>.</p><p class="lim">In the whole group the difference wasn’t clear, and a block manufacturer paid for the study.</p></section>
+</div>
+<h3>The curriculum map</h3>
+<p>Brazil’s national curriculum, the BNCC, organizes early childhood education into five fields of experience. They are the same five groups used here, with the goals that schools work on from 1 year and 7 months to 3 years and 11 months<sup><a href="#fonte-12" aria-label="Source 12">12</a></sup>. The wording is our own summary. Tap a goal to see the activities that train it.</p>
+<div id="mapa-bncc"></div>
+</article>
+
+<article class="cap" hidden id="g-marcos" data-n="Milestones at 30 months" data-r="What most children already do, to check off and take to the pediatrician" data-i="marcos" data-c="s">
+<p class="abre">The milestones of the CDC, the United States health agency, describe what at least 75% of children do by this age<sup><a href="#fonte-1" aria-label="Source 1">1</a></sup>. They aren’t a test. Use them to choose activities and to start a conversation at the checkup: the American Academy of Pediatrics recommends developmental screening at 9, at 18 and precisely at 30 months<sup><a href="#fonte-13" aria-label="Source 13">13</a></sup>.</p>
+<p>Check off what <span class="g">she</span> already does. Next to each one is an activity that trains it.</p>
+<div id="lista-marcos"></div>
+<p class="resultado" id="r-marcos" role="status"></p>
+<div class="acoes"><button type="button" class="bt" id="copia-marcos">Copy to take to the pediatrician</button></div>
+<p>If <span class="g">she</span> doesn’t do several of these yet, or lost something <span class="g">she</span> used to do, take the list to the pediatrician without waiting for the next routine visit. <a href="#pediatra">See when to call</a>.</p>
+</article>
+
+<article class="cap" hidden id="g-escolher" data-n="Potty or pacifier first?" data-r="One at a time, and how to decide where to start" data-i="calendario" data-c="b">
+<p class="abre">The SBP asks parents not to start toilet training during a stressful time<sup><a href="#fonte-14" aria-label="Source 14">14</a></sup>. Zero to Three, an American early childhood organization, suggests waiting when several changes come together<sup><a href="#fonte-15" aria-label="Source 15">15</a></sup>. Giving up the pacifier is one of them.</p>
+<p>The sources don’t say which comes first. The suggestion below is this guide’s own and only applies that rule: one change at a time.</p>
+<div class="provas">
+<section><h3>Already showing signs of readiness</h3><p class="faz"><b>Potty first.</b> Make the most of the interest. The pacifier stays, only for sleeping, until the bathroom becomes routine, some four weeks.</p><p><a href="#sinais">Check the signs</a></p></section>
+<section><h3>Almost no signs yet</h3><p class="faz"><b>Pacifier first.</b> The potty stays in the bathroom, in sight, with no pressure. By the time the signs appear, the pacifier will be gone.</p><p><a href="#chupeta">See the four steps</a></p></section>
+<section><h3>A sibling on the way, a move, illness or a new school</h3><p class="faz"><b>Neither for now.</b> Play, sleep well and pick it up again when the house calms down. Waiting a few weeks does no harm.</p></section>
+</div>
+<h3>How this fits into the six weeks</h3>
+<p>In the original calendar the first two include Christmas and New Year: visitors, travel, sleep at odd hours. They are for preparing. The real change starts in week 3. Choose the path on the Today screen or in the settings, and the <a href="#plano">Plan</a> shows what to do each week.</p>
+<p>Shorter holidays? Use the first days to prepare and follow the same order. Toilet training as a whole usually takes 6 to 12 months<sup><a href="#fonte-14" aria-label="Source 14">14</a></sup>, so the goal of the holidays is to start well, not to finish.</p>
+</article>
+
+<article class="cap" hidden id="g-chupeta" data-n="Giving up the pacifier" data-r="Four steps, ready-made phrases and goodbye ideas" data-i="chupeta" data-c="s">
+<p class="abre">You can go slowly, but the deadline is age 3. The American Academy of Pediatric Dentistry recommends stopping by 36 months<sup><a href="#fonte-16" aria-label="Source 16">16</a></sup>. In Brazil, the pediatric dentistry association and the Ministry of Health also treat age 3 as the limit, with the ideal around 2<sup><a href="#fonte-17" aria-label="Source 17">17</a></sup>. The SBP is stricter and advises limiting use to the first year<sup><a href="#fonte-18" aria-label="Source 18">18</a></sup>. At 2 and a half, you have some six months to do this calmly.</p>
+<p class="regra"><strong>One change at a time.</strong> Pacifier or potty, never both in the same week. <a href="#escolher">Where do we start?</a></p>
+<h3>The plan in four steps</h3>
+<p>The two weeks per step follow the slow transition suggested by Banner Health, a hospital network in the United States<sup><a href="#fonte-19" aria-label="Source 19">19</a></sup>.</p>
+<ol class="passos">
+<li><div><h4>Take it out of the day, for two weeks</h4><p>Pacifier only for the nap and the night. It lives in a box near the bed, out of sight and with no clip on the clothes. When <span class="g">she</span> asks, offer a hug, water, the stuffed animal or soap bubbles.</p><p class="av">The Cleveland Clinic, an American hospital, accepts it for sleeping until age 3, but not all day long at this age<sup><a href="#fonte-20" aria-label="Source 20">20</a></sup>.</p><label class="feito"><input type="checkbox" data-k="c-1">Step done</label></div></li>
+<li><div><h4>Take it out of the nap, for two more</h4><p>Always repeat the same ritual: curtain closed, a book, the stuffed animal, soft music. This is what will replace the pacifier, so it has to be firm before the goodbye. If the nap gets shorter, do half an hour of rest in the bedroom, with books.</p><label class="feito"><input type="checkbox" data-k="c-2">Step done</label></div></li>
+<li><div><h4>Say goodbye, on a calm day</h4><p>Give a warning two or three days ahead, with the same phrase. Gather all the pacifiers from the house, the bag, the car and the grandparents’ house. One forgotten in a drawer starts the story over.</p><label class="feito"><input type="checkbox" data-k="c-3">Step done</label></div></li>
+<li><div><h4>Hold on through the first nights</h4><p>Crying for a few days and a few nights is expected<sup><a href="#fonte-20" aria-label="Source 20">20</a></sup>. Stay close, repeat the same phrase, give comfort and don’t give it back. Avoid travel and visitors that week. You can mark the nights in the <a href="#diario">Diary</a>.</p><label class="feito"><input type="checkbox" data-k="c-4">Step done</label></div></li>
+</ol>
+<h3>What to say</h3>
+<dl class="falas">
+<div><dt>By day, when <span class="g">she</span> asks for it</dt><dd>“The pacifier belongs to the bed. It’s resting now. Do you want a hug or the bunny?”</dd></div>
+<div><dt>In the middle of the crying</dt><dd>“You wanted the pacifier. It really is hard. I’ll stay here with you.”</dd></div>
+<div><dt>In the middle of the night</dt><dd>“The pacifier is gone. The bunny is here. You can sleep.”</dd></div>
+<div><dt>In the morning</dt><dd>“You slept the whole night with the bunny.”</dd></div>
+</dl>
+<h3>Four goodbyes that <span class="g">she</span> understands</h3>
+<ul class="lista">
+<li><strong>Trade at the store.</strong> <span class="g">She</span> chooses a toy and pays with the pacifiers. Arrange it with the clerk beforehand.</li>
+<li><strong>The pacifier fairy.</strong> The little box stays near the bed and, in the morning, there is a present in its place.</li>
+<li><strong>A goodbye party.</strong> A simple cake, a drawing and a goodbye to each pacifier.</li>
+<li><strong>Santa Claus.</strong> It is a tradition in many homes, but Christmas has visitors, noise and late nights. Only hand it over on the day if the pacifier is already just for the night. Otherwise, send it by mail in January.</li>
+</ul>
+<p class="av">The first three are among the Cleveland Clinic’s suggestions<sup><a href="#fonte-20" aria-label="Source 20">20</a></sup>.</p>
+<h3>What gets in the way</h3>
+<ul class="lista evite">
+<li><strong>Pepper, vinegar or bitter medicine on the nipple.</strong> It scares and breaks trust.</li>
+<li><strong>Cutting or piercing the tip.</strong> A piece that comes loose can cause choking<sup><a href="#fonte-18" aria-label="Source 18">18</a></sup>.</li>
+<li><strong>Calling it “baby stuff”</strong> or comparing with a cousin.</li>
+<li><strong>Giving it back in the middle of the crying.</strong> If you need to step back, do it on purpose: return to the previous step and try again in a few weeks.</li>
+<li><strong>Swapping the pacifier for a bottle</strong> at bedtime. It just moves the habit somewhere else.</li>
+</ul>
+<h3>Why it is worth it</h3>
+<ul class="lista">
+<li><strong>Bite.</strong> Prolonged use favors open bite and crossbite<sup><a href="#fonte-16" aria-label="Source 16">16</a></sup>. If it stops early, the teeth may still correct themselves<sup><a href="#fonte-17" aria-label="Source 17">17</a></sup>.</li>
+<li><strong>Ears.</strong> Ear infections are more common in pacifier users<sup><a href="#fonte-16" aria-label="Source 16">16</a></sup><sup><a href="#fonte-18" aria-label="Source 18">18</a></sup>.</li>
+<li><strong>Mouth.</strong> Thrush and mouth sores show up more<sup><a href="#fonte-18" aria-label="Source 18">18</a></sup>.</li>
+<li><strong>Speech.</strong> A busy mouth practices less conversation. Research is still divided on the size of that effect<sup><a href="#fonte-20" aria-label="Source 20">20</a></sup>.</li>
+</ul>
+<h3>Questions</h3>
+<div class="duv">
+<details><summary>Can I take it away all at once?</summary><p>Yes. Some families prefer it, and at 2 and a half <span class="g">she</span> already understands “all gone.” The gradual path is what the Cleveland Clinic usually suggests<sup><a href="#fonte-20" aria-label="Source 20">20</a></sup>. Choose one, give a warning first and stick with it to the end.</p></details>
+<details><summary><span class="g">She</span> started sucking <span class="g" data-m="his">her</span> thumb. Now what?</summary><p>Keep the hands busy with a stuffed animal, a little blanket or play dough, without scolding and without covering the hand. If it lasts for weeks, talk to the pediatric dentist.</p></details>
+<details><summary>The nap disappeared</summary><p>It happens for a few days. Keep the rest time in the bedroom, at the same hour, and bring bedtime forward a little if <span class="g">she</span> is exhausted.</p></details>
+<details><summary><span class="g">She</span> got sick in the middle of the plan</summary><p>Stop where you are, look after <span class="g">her</span> and pick it up again after a few good days. No need to go back to the beginning.</p></details>
+<details><summary>School or grandma still gives the pacifier</summary><p>Agree on the date, the phrase and the stuffed animal. The rule has to be the same everywhere, or the bargaining starts over in each place.</p></details>
+<details><summary>The front teeth no longer touch</summary><p>Book the pediatric dentist. Stopping is the first step, and the sooner it is, the better the chance that the teeth correct themselves<sup><a href="#fonte-17" aria-label="Source 17">17</a></sup>.</p></details>
+<details><summary>We tried everything and it didn’t work</summary><p>The SBP suggests seeking professional support when the habit is established and the family wants to end it<sup><a href="#fonte-18" aria-label="Source 18">18</a></sup>. The pediatrician and the pediatric dentist are where to start.</p></details>
+</div>
+</article>
+
+<article class="cap" hidden id="g-banheiro" data-n="Out of diapers" data-r="Signs, seven steps, poop, nights and when to stop" data-i="penico" data-c="b">
+<p class="abre">The child sets the pace. The SBP recommends starting only when the signs of readiness appear, which usually happens between 24 and 36 months<sup><a href="#fonte-14" aria-label="Source 14">14</a></sup>. At 30 months, <span class="g">she</span> is right in the middle of the range.</p>
+<div class="nums"><p><b>3 to 5 min</b>is the most <span class="g">she</span> should sit on the potty at a time<sup><a href="#fonte-14" aria-label="Source 14">14</a></sup></p><p><b>6 to 12 months</b>is how long the whole process usually takes<sup><a href="#fonte-14" aria-label="Source 14">14</a></sup></p><p><b>1 to 3 months</b>of break, if <span class="g">she</span> refuses<sup><a href="#fonte-14" aria-label="Source 14">14</a></sup></p></div>
+<p class="regra"><strong>One change at a time.</strong> The SBP asks parents not to start during a stressful time<sup><a href="#fonte-14" aria-label="Source 14">14</a></sup>, and Zero to Three, an American early childhood organization, suggests waiting when several changes come together<sup><a href="#fonte-15" aria-label="Source 15">15</a></sup>. Giving up the pacifier is one of them. <a href="#escolher">Where do we start?</a></p>
+<h3 id="sinais">Signs that you can start</h3>
+<p>Check off what already happens. The five in bold appear both on the SBP’s list<sup><a href="#fonte-14" aria-label="Source 14">14</a></sup> and on the American Academy of Pediatrics’<sup><a href="#fonte-21" aria-label="Source 21">21</a></sup>. It is a support for observing, not a test.</p>
+<div class="sin" id="lista-sinais">
+<fieldset><legend>Body</legend>
+<label class="ck es"><input type="checkbox" data-k="s-seca" data-falta="staying dry for 2 hours"><span>Keeps the diaper dry for 2 hours or more</span></label>
+<label class="ck es"><input type="checkbox" data-k="s-anda" data-falta="getting to the bathroom and helping with clothes"><span>Walks to the bathroom, sits and helps take the clothes off</span></label>
+<label class="ck"><input type="checkbox" data-k="s-senta"><span>Can stay sitting for 3 to 5 minutes</span></label>
+<label class="ck"><input type="checkbox" data-k="s-brinca"><span>Stays with the same activity for more than 5 minutes</span></label></fieldset>
+<fieldset><legend>Communication</legend>
+<label class="ck es"><input type="checkbox" data-k="s-entende" data-falta="following simple instructions"><span>Understands and follows simple instructions</span></label>
+<label class="ck es"><input type="checkbox" data-k="s-avisa" data-falta="showing that it is coming"><span>Shows that it is coming: says so, stops, squats, strains</span></label>
+<label class="ck"><input type="checkbox" data-k="s-palavra"><span>Has a word or gesture for pee and poop</span></label>
+<label class="ck"><input type="checkbox" data-k="s-banho"><span>Tells you about peeing in the bath</span></label></fieldset>
+<fieldset><legend>Willingness</legend>
+<label class="ck es"><input type="checkbox" data-k="s-incomoda" data-falta="minding the diaper or asking for the potty"><span>Minds a dirty diaper, or asks for the potty or underwear</span></label>
+<label class="ck"><input type="checkbox" data-k="s-curiosa"><span>Is curious about people using the bathroom</span></label>
+<label class="ck"><input type="checkbox" data-k="s-imita"><span>Likes to imitate adults</span></label>
+<label class="ck"><input type="checkbox" data-k="s-sozinha"><span>Wants to do things alone and says “no” with gusto</span></label></fieldset>
+</div>
+<p class="resultado" id="resultado" role="status">Check off what already happens at home.</p>
+<h3>What to get ready first</h3>
+<div class="sin">
+<div><label class="ck"><input type="checkbox" data-k="k-penico"><span>A firm, low potty, with <span class="g" data-m="his">her</span> feet resting on the floor</span></label>
+<label class="ck"><input type="checkbox" data-k="k-redutor"><span>A child’s toilet seat and a step stool, if you will use the toilet</span></label>
+<label class="ck"><input type="checkbox" data-k="k-roupa"><span>8 to 10 pairs of underwear and elastic shorts, with no buttons or overalls</span></label></div>
+<div><label class="ck"><input type="checkbox" data-k="k-capa"><span>A waterproof mattress cover</span></label>
+<label class="ck"><input type="checkbox" data-k="k-pano"><span>A floor cloth at hand, and cleaning products locked away</span></label></div>
+<div><label class="ck"><input type="checkbox" data-k="k-livro"><span>A book to read on the potty</span></label>
+<label class="ck"><input type="checkbox" data-k="k-palavras"><span>Words agreed among all the adults: pee, poop, potty, penis, vulva</span></label></div>
+</div>
+<h3>Step by step</h3>
+<ol class="passos">
+<li><div><h4>Introduce the potty</h4><p>It is <span class="g" data-m="his">hers</span>: <span class="g">she</span> chooses it, touches it, sits on it with clothes on and has the doll sit too. Let <span class="g">her</span> see an adult use the bathroom and wash hands<sup><a href="#fonte-14" aria-label="Source 14">14</a></sup>.</p><p class="av">Move on when <span class="g">she</span> sits without fear.</p><label class="feito"><input type="checkbox" data-k="b-1">Step done</label></div></li>
+<li><div><h4>Sit without a diaper, at set times</h4><p>On waking, after meals, before the bath and before bed. Right after taking off a wet diaper is a good moment<sup><a href="#fonte-14" aria-label="Source 14">14</a></sup>. With a book, for a few minutes, and <span class="g">she</span> gets up whenever <span class="g">she</span> wants. Nothing came out? That’s fine.</p><p class="av">Move on when pee has landed in the potty a few times.</p><label class="feito"><input type="checkbox" data-k="b-2">Step done</label></div></li>
+<li><div><h4>Three days at home, without a diaper</h4><p>No visitors and no travel. The potty stays in the room you are in. Invite when you change activities, more or less every two hours. “Potty time” works better than “do you need to pee?”, because at this age the answer is almost always no.</p><p class="av">Move on when <span class="g">she</span> starts telling you or running to the potty.</p><label class="feito"><input type="checkbox" data-k="b-3">Step done</label></div></li>
+<li><div><h4>Underwear during the day</h4><p>The American Academy of Pediatrics suggests switching right at the start<sup><a href="#fonte-21" aria-label="Source 21">21</a></sup>. The SBP speaks of training pants after a week or more of success<sup><a href="#fonte-14" aria-label="Source 14">14</a></sup>. Choose one way and stick with it.</p><label class="feito"><input type="checkbox" data-k="b-4">Step done</label></div></li>
+<li><div><h4>Leave the house</h4><p>Pee before going out, a travel potty or a folding seat, two changes of clothes and a bag. Start with outings of less than an hour.</p><label class="feito"><input type="checkbox" data-k="b-5">Step done</label></div></li>
+<li><div><h4>Move to the toilet</h4><p>Only when <span class="g">she</span> is confident on the potty. The child’s seat has to be firm and the feet supported on a stool<sup><a href="#fonte-14" aria-label="Source 14">14</a></sup>. Let <span class="g">her</span> flush, if <span class="g">she</span> wants to<sup><a href="#fonte-21" aria-label="Source 21">21</a></sup>.</p><label class="feito"><input type="checkbox" data-k="b-6">Step done</label></div></li>
+<li><div><h4>Nap and night, last</h4><p>Holding pee while asleep depends on maturing, not on training. A diaper at night is normal: the SBP only speaks of bedwetting as a condition after age 5<sup><a href="#fonte-22" aria-label="Source 22">22</a></sup>. Try taking it off when <span class="g">she</span> wakes up dry for one or two weeks in a row.</p><label class="feito"><input type="checkbox" data-k="b-7">Step done</label></div></li>
+</ol>
+<p>To keep track of times and accidents, use the <a href="#diario-penico">potty log</a>, in the Diary. It is the record that pediatricians usually ask for.</p>
+<h3>What to say</h3>
+<dl class="falas">
+<div><dt>It worked</dt><dd>“You felt the pee and went to the potty.”</dd></div>
+<div><dt>An accident</dt><dd>“The pee got away. Let’s change together.”</dd></div>
+<div><dt><span class="g">She</span> refused</dt><dd>“That’s fine. We’ll try later.”</dd></div>
+<div><dt>Squirming in the middle of play</dt><dd>“Your body is telling you something. The car will wait here.”</dd></div>
+</dl>
+<p>Simple, specific praise is enough. The SBP and the American Academy advise against sweets or toys as prizes<sup><a href="#fonte-14" aria-label="Source 14">14</a></sup><sup><a href="#fonte-21" aria-label="Source 21">21</a></sup>, and Zero to Three points out that too much celebration also weighs when nothing comes out<sup><a href="#fonte-15" aria-label="Source 15">15</a></sup>.</p>
+<h3>Poop usually takes longer</h3>
+<p>About 20% of children spend at least a month refusing to poop in the potty or the toilet<sup><a href="#fonte-14" aria-label="Source 14">14</a></sup>. Forcing makes it worse.</p>
+<ul class="lista">
+<li><strong>Build a bridge.</strong> First, poop in the diaper, but in the bathroom. Then, sitting on the potty with the diaper still on. Then, without it.</li>
+<li><strong>Use the bowel’s own clock.</strong> Sit after meals, with the feet supported.</li>
+<li><strong>Look after the plate.</strong> Water through the day, fruit, vegetables, beans.</li>
+<li><strong>Hard poop, in pellets, or pain:</strong> treat the constipation with the pediatrician before going on with toilet training<sup><a href="#fonte-14" aria-label="Source 14">14</a></sup>. No laxatives on your own.</li>
+</ul>
+<h3>Hygiene</h3>
+<ul class="lista">
+<li>Wipe from front to back, above all for girls, who sit with their legs apart<sup><a href="#fonte-21" aria-label="Source 21">21</a></sup>.</li>
+<li>Boys start sitting down. Standing comes later, once poop is sorted out.</li>
+<li>Always wash hands, even when nothing came out.</li>
+<li>The adult is still the one who finishes wiping, for a good while.</li>
+</ul>
+<h3>What gets in the way</h3>
+<ul class="lista evite">
+<li><strong>Punishment, scolding or shame</strong> over an accident<sup><a href="#fonte-14" aria-label="Source 14">14</a></sup>.</li>
+<li><strong>Holding a child on the potty by force</strong> or leaving <span class="g">her</span> sitting for more than 5 minutes<sup><a href="#fonte-14" aria-label="Source 14">14</a></sup>.</li>
+<li><strong>Saying that it is dirty, smelly or disgusting</strong><sup><a href="#fonte-14" aria-label="Source 14">14</a></sup><sup><a href="#fonte-21" aria-label="Source 21">21</a></sup>.</li>
+<li><strong>Every adult doing it differently.</strong> Agree on words, times and the reaction to accidents<sup><a href="#fonte-14" aria-label="Source 14">14</a></sup>.</li>
+<li><strong>Asking every ten minutes.</strong> <span class="g">She</span> stops listening to <span class="g" data-m="his">her</span> own body.</li>
+</ul>
+<h3>When to stop</h3>
+<p>Crying at potty time, holding pee or poop, a fight every day: stop for 1 to 3 months<sup><a href="#fonte-14" aria-label="Source 14">14</a></sup>. Go back to diapers without a lecture, leave the potty in sight and start over at step 1. If <span class="g">she</span> is holding poop, talk to the pediatrician too. According to the SBP, when it doesn’t work, most of the time the signs of readiness were missing<sup><a href="#fonte-23" aria-label="Source 23">23</a></sup>.</p>
+<h3>Still in diapers at 2 and a half is normal</h3>
+<div class="bar"><div>2 and a half<span><i style="width:22%">22%</i></span></div><div>3 and a half<span><i style="width:88%">88%</i></span></div></div>
+<p>That is the share already out of diapers, in United States data cited by Zero to Three<sup><a href="#fonte-15" aria-label="Source 15">15</a></sup>. In Brazil, the SBP cites an average start at 22 months and finish at 27, but notes that over 50 years the average age at finishing rose from 24 to between 36 and 39 months<sup><a href="#fonte-14" aria-label="Source 14">14</a></sup>.</p>
+<h3>Questions</h3>
+<div class="duv">
+<details><summary>Potty or toilet with a child’s seat?</summary><p>The potty at first. The feet are on the floor, the position helps, there is less fear of falling and you can take it with you<sup><a href="#fonte-14" aria-label="Source 14">14</a></sup>.</p></details>
+<details><summary>Does three-day potty training work?</summary><p>Three days at home are a good start, not a deadline. The whole process usually takes 6 to 12 months<sup><a href="#fonte-14" aria-label="Source 14">14</a></sup>.</p></details>
+<details><summary>Is summer the best time?</summary><p>It helps with light clothes and drying. It doesn’t replace the signs of readiness.</p></details>
+<details><summary><span class="g">She</span> is afraid of the flush</summary><p>Flush after <span class="g">she</span> has left the bathroom, or let <span class="g">her</span> press it<sup><a href="#fonte-21" aria-label="Source 21">21</a></sup>. The <a href="#teatro">sock theater</a> helps talk about it.</p></details>
+<details><summary>It was going well and the accidents came back</summary><p>It is common in stressful times, and usually goes back to how it was when the house calms down<sup><a href="#fonte-15" aria-label="Source 15">15</a></sup>. Return to the set times for a few days. If it comes with pain, fever or constipation, talk to the pediatrician.</p></details>
+<details><summary>There is a trip in the middle</summary><p>Take the potty and keep the times. A diaper on a long journey doesn’t spoil the process, as long as you explain: “it’s just for the road.”</p></details>
+<details><summary>Do pull-ups help?</summary><p>They are useful on outings. Day to day, to <span class="g">her</span>, they still feel like a diaper.</p></details>
+</div>
+</article>
+
+<article class="cap" hidden id="g-birras" data-n="When a tantrum comes" data-r="Six steps to get through it without a fight" data-i="birra" data-c="y">
+<p class="abre">With so much that is new, frustration shows up. At this age <span class="g">she</span> feels a lot and still says little. Before anything else, check the four usual triggers: hunger, tiredness, heat and a sudden change of activity.</p>
+<ol class="passos">
+<li><div><h4>Get close and lower your voice</h4><p>Your calm body is the first message.</p></div></li>
+<li><div><h4>Name what <span class="g">she</span> feels</h4><p>“You got angry because the water ran out.”</p></div></li>
+<li><div><h4>Keep the limit in one sentence</h4><p>“No hitting. I’ll hold your hand.”</p></div></li>
+<li><div><h4>Offer two ways out</h4><p>“A hug or a pillow?”</p></div></li>
+<li><div><h4>Wait for it to pass</h4><p>A long explanation doesn’t get in while there is crying.</p></div></li>
+<li><div><h4>Hug and get on with the day</h4><p>Later, notice what you want to see again: “you waited for your turn.”</p></div></li>
+</ol>
+<h3>To practice while calm</h3>
+<p><a href="#flor-vela">Smell the flower, blow out the candle</a> only works in the heat of anger if it is already a familiar game. <a href="#caretas">Faces in the mirror</a> and <a href="#teatro">Sock theater</a> give the words that are missing in the crying.</p>
+<h3>In public</h3>
+<p>Move to a quieter corner, crouch down and use the same phrase as at home. People giving you looks don’t need an answer. If <span class="g">she</span> throws <span class="g">herself</span> on the floor, move away anything that could hurt and stay beside <span class="g">her</span>.</p>
+</article>
+
+<article class="cap" hidden id="g-seguranca" data-n="Safety and choking" data-r="Water, choking, sun, mosquitoes and the house" data-i="boia" data-c="v">
+<p class="abre">What you can’t improvise. In Brazil, where this guide was written, drowning is the second leading cause of death between ages 1 and 4, and more than half of the deaths up to age 9 happen at home<sup><a href="#fonte-24" aria-label="Source 24">24</a></sup>. It takes just 3 to 5 centimeters of water, an inch or two<sup><a href="#fonte-25" aria-label="Source 25">25</a></sup>.</p>
+<div class="tel" id="g-tel"><p><b><a href="tel:911">911</a></b>US and Canada</p><p><b><a href="tel:999">999</a></b>United Kingdom</p><p><b><a href="tel:112">112</a></b>Europe</p><p><b><a href="tel:000">000</a></b>Australia</p><p><b><a href="tel:192">192</a></b>Brazil (ambulance)</p></div>
+<p><strong>Poisoning:</strong> <a href="tel:18002221222">1-800-222-1222</a> in the US, <a href="tel:111">111</a> in the UK, <a href="tel:131126">13 11 26</a> in Australia, <a href="tel:08007226001">0800 722 6001</a> in Brazil. If you live somewhere else, look up both numbers today and save them on your phone.</p>
+<h3 id="engasgo">Choking: what to do</h3>
+<p>The guidance changed in October 2025: now you start with the back blows<sup><a href="#fonte-26" aria-label="Source 26">26</a></sup>. It applies to children over 1 year old. For younger babies the procedure is different.</p>
+<div class="socorro">
+<section><h4>Coughing, crying or talking</h4><p>Don’t hit or squeeze. Encourage coughing and stay close. If it doesn’t get better, call your emergency number<sup><a href="#fonte-27" aria-label="Source 27">27</a></sup>.</p></section>
+<section class="grave"><h4>Can’t cough, can’t speak, can’t breathe</h4>
+<ol><li>Ask someone to call your emergency number. If nobody is around, start the procedure and call on speakerphone.</li><li>Kneel behind <span class="g">her</span> and lean <span class="g" data-m="his">her</span> body forward, resting on your arm.</li><li>Give <b>5 firm blows</b> between the shoulder blades, with the heel of your hand.</li><li>Still stuck? Closed fist above the navel and below the breastbone, the other hand over it, and <b>5 thrusts</b> inward and upward.</li><li>Alternate 5 and 5 until it comes out or help arrives. With a small child, under 20 kg (44 lb), use moderate force<sup><a href="#fonte-27" aria-label="Source 27">27</a></sup>.</li></ol></section>
+<section class="grave"><h4>Passed out</h4><p>Lay <span class="g">her</span> on the floor, with the emergency service on the line, and start chest compressions, 100 to 120 a minute<sup><a href="#fonte-26" aria-label="Source 26">26</a></sup>. Look in the mouth before each breath and take out only what you can see. Never sweep a finger in blindly<sup><a href="#fonte-27" aria-label="Source 27">27</a></sup>.</p></section>
+</div>
+<p>Reading doesn’t replace practice: a first aid course of a few hours is worth the trip. After a choking rescue, go to the emergency room even if <span class="g">she</span> seems fine.</p>
+<h3>To prevent choking</h3><ul class="lista">
+<li><strong>The roll test:</strong> if a piece fits through a toilet paper roll, it is too small for this age.</li>
+<li>Grapes and cherry tomatoes in quarters, cut lengthwise.</li>
+<li>Until age 4, no popcorn, whole nuts, hard candy, marshmallow, raw carrot sticks or sausage in rounds<sup><a href="#fonte-5" aria-label="Source 5">5</a></sup>.</li>
+<li>Latex balloons, no. When one bursts, the piece blocks the throat, and the risk lasts until age 8<sup><a href="#fonte-5" aria-label="Source 5">5</a></sup>. Use bubbles or a sock ball.</li>
+<li>Button batteries, magnets and coins stay locked away. If <span class="g">she</span> swallows a battery or a magnet, go straight to the emergency room.</li>
+<li>Always eat sitting down, never running, lying down or in a moving car.</li>
+</ul>
+<h3>Water</h3><ul class="lista">
+<li>One adult at a time is in charge, without a phone, an arm’s length away. That goes for the pool and for the bath.</li>
+<li>Basin, bucket and inflatable pool: empty them as soon as the play is over. The SBP asks that they stay out of reach until age 5<sup><a href="#fonte-28" aria-label="Source 28">28</a></sup>.</li>
+<li>With toilet training <span class="g">she</span> will be in and out of the bathroom more. Toilet lid down, dry floor, products up high.</li>
+<li>Arm floats aren’t safety equipment. A life jacket of the right size is.</li>
+</ul>
+<h3>Sun and heat</h3><ul class="lista">
+<li>Outdoors before 10 am and after 4 pm, with a hat, shade and light clothes<sup><a href="#fonte-29" aria-label="Source 29">29</a></sup>.</li>
+<li>Children’s sunscreen with SPF above 30<sup><a href="#fonte-30" aria-label="Source 30">30</a></sup>, put on 20 to 30 minutes before and again after water or sweat<sup><a href="#fonte-29" aria-label="Source 29">29</a></sup>.</li>
+<li>Offer water all the time, even if <span class="g">she</span> doesn’t ask. It helps the bowel too.</li>
+<li>Never leave <span class="g">her</span> in the car, not even for a minute.</li>
+</ul>
+<h3>Mosquitoes</h3><ul class="lista">
+<li>DEET: in Brazil, from ages 2 to 12, only up to 10%, at most three times a day<sup><a href="#fonte-31" aria-label="Source 31">31</a></sup>. The limit changes from country to country: follow the label where you live.</li>
+<li>Icaridin (picaridin): follow the age shown on the label<sup><a href="#fonte-31" aria-label="Source 31">31</a></sup>.</li>
+<li>Put it on your hand and then on <span class="g" data-m="his">her</span> skin. Sunscreen first, repellent last<sup><a href="#fonte-31" aria-label="Source 31">31</a></sup>, with 20 to 40 minutes between the two<sup><a href="#fonte-32" aria-label="Source 32">32</a></sup>.</li>
+<li>Turn over saucers, buckets and toys that collect water.</li>
+</ul>
+<h3>House</h3><ul class="lista">
+<li>Medicine, alcohol and cleaning products locked and up high, never in a soda bottle.</li>
+<li>Pan handles turned inward and the child away from the oven.</li>
+<li>Guards on the windows, a gate on the stairs, tall furniture fixed to the wall.</li>
+<li>Rented house or relatives’ house: do a round at the height of <span class="g" data-m="his">her</span> eyes as soon as you arrive.</li>
+</ul>
+</article>
+
+<article class="cap" hidden id="g-pediatra" data-n="When to call the pediatrician" data-r="Now, the same day or at the next visit" data-i="medico" data-c="s">
+<p class="abre">This guide gives general information and doesn’t assess your child. Only someone who examines <span class="g">her</span> can tell whether there is constipation, a urinary infection, a change in the bite or a developmental delay.</p>
+<h3>Emergency room, now</h3><ul class="lista evite">
+<li>Swallowed a battery or a magnet.</li>
+<li>Swallowed medicine or a cleaning product. Don’t make <span class="g">her</span> vomit, and call <a href="#g-tel">your poison line</a> on the way, with the package in your hand.</li>
+<li>Choked and still has a cough, wheezing or trouble breathing. If <span class="g">she</span> can’t breathe, <a href="#engasgo">see what to do</a>.</li>
+</ul>
+<h3>Doctor the same day</h3><ul class="lista evite">
+<li>More than 8 hours without peeing.</li>
+<li>Fever with pain when peeing, or blood in the pee.</li>
+<li>A lot of thirst, a lot of pee and weight loss.</li>
+</ul>
+<h3>Make an appointment</h3><ul class="lista">
+<li><strong>Bowel:</strong> hard poop, pain, blood or a child who holds it in<sup><a href="#fonte-14" aria-label="Source 14">14</a></sup>.</li>
+<li><strong>Toilet training:</strong> several tries without success, no signs of readiness at 36 months or daytime diapers after 48<sup><a href="#fonte-14" aria-label="Source 14">14</a></sup>.</li>
+<li><strong>Accidents:</strong> they came back after months of staying dry, for no clear reason.</li>
+<li><strong>Pacifier:</strong> all-day use close to age 3, a changed bite or repeated ear infections.</li>
+<li><strong>Development:</strong> several milestones missing, a lost skill or your own feeling that something isn’t right<sup><a href="#fonte-1" aria-label="Source 1">1</a></sup>.</li>
+</ul>
+<h3>Take notes with you</h3><ul class="lista">
+<li>Three days of times for pee, poop and accidents. The <a href="#diario-penico">Diary log</a> copies it ready to send.</li>
+<li>What the poop is like: pellets, soft, very loose.</li>
+<li>Words and sentences that <span class="g">she</span> says. The <a href="#marcos">milestone list</a> can be copied too.</li>
+<li>The moments when <span class="g">she</span> uses the pacifier.</li>
+<li>A question to ask: “does <span class="g">she</span> need the 30-month screening?”</li>
+</ul>
+</article>
+
+<article class="cap" hidden id="g-viagem" data-n="Travel and other people’s houses" data-r="Road, plane, a different bed and a packing routine" data-i="viagem" data-c="b">
+<p class="abre">Away from home, the order of the day matters more than ever: same book, same stuffed animal, same phrase before sleep. The rest can be different.</p>
+<h3>Before you leave</h3><ul class="lista">
+<li>Tell the trip in five sentences, the day before and again in the morning. There is one ready in <a href="#historias">Stories and rhymes</a>.</li>
+<li><a href="#mala">Packing the suitcase</a> is a game: <span class="g">she</span> chooses three things and one stuffed animal.</li>
+<li>At hand, not in the trunk: water, fruit, a change of clothes, a bag, wipes, the travel potty, two books and stickers.</li>
+</ul>
+<h3>In the car</h3><ul class="lista">
+<li>In Brazil, from ages 1 to 4 the law requires a car seat in the back, within the weight the manufacturer states<sup><a href="#fonte-33" aria-label="Source 33">33</a></sup>. Check the rule where you live. It goes for short trips, ride-hailing cars and grandma’s car.</li>
+<li>Never take <span class="g">her</span> out of the seat while the car is moving. Crying a lot? Stop somewhere safe.</li>
+<li>Stop every two hours to run, drink water and use the potty.</li>
+<li>Snacks only with the car parked: while driving, nobody sees a child choking in time.</li>
+</ul>
+<h3>Games for the road, the line and the restaurant</h3>
+<p>There are 12. In Play, tap “In the car or in line.” The least tiring ones: <a href="#bingo">Road finds</a>, <a href="#dedinhos">Finger family</a>, <a href="#adesivos">Sticker trail</a> and <a href="#telefone">Hello, grandma!</a>.</p>
+<h3>On the plane</h3>
+<p>During takeoff and landing, offer water or something to chew calmly: swallowing relieves the pressure in the ears.</p>
+<h3>At other people’s houses</h3><ul class="lista">
+<li>A round on arrival, at the height of <span class="g" data-m="his">her</span> eyes: pool, stairs, outlets, products under the sink, medicine in a visitor’s bag, the dog.</li>
+<li>Agree with the adults on who is watching the water. “Everybody” means nobody.</li>
+<li>Set up the sleeping corner before night comes, with the smell of home: <span class="g" data-m="his">her</span> own pillowcase.</li>
+</ul>
+<h3>And the potty? And the pacifier?</h3>
+<p>A trip isn’t the time to start a new step. Keep the one that is already firm and go on when you get back. A diaper on a long journey spoils nothing, as long as you explain.</p>
+</article>
+
+<article class="cap" hidden id="g-historias" data-n="Stories and rhymes" data-r="Eight five-sentence stories, with {her|his} name in them, and six rhymes" data-i="historia" data-c="y">
+<p class="abre">Short stories to tell without a book, on the potty, in the car or in the dark. If you put the name in the settings, it already appears here. Tell it the same way three nights in a row: it is the repetition that calms.</p>
+<div id="lista-historias"></div>
+<h3>Rhymes to make up a tune for</h3>
+<p>They fit any song you already sing. Choose one for each time of day and don’t change it.</p>
+<div id="lista-versos"></div>
+</article>
+
+<article class="cap" hidden id="g-volta" data-n="The last week before school" data-r="Sleep, talk, backpack and the first days" data-i="volta" data-c="s">
+<p class="abre">One week is enough to get back into the rhythm, if sleep comes first.</p>
+<div class="provas">
+<section><h3>Sleep</h3><p>Move bedtime and wake-up time some 15 minutes a day, until you reach the school schedule.</p></section>
+<section><h3>A talk with the school</h3><p>Tell them which potty step <span class="g">she</span> is on, which words <span class="g">she</span> uses, how often <span class="g">she</span> goes and whether the pacifier is over. Ask for the same reaction to accidents. The Diary puts this summary together for you to copy.</p></section>
+<section><h3>Backpack</h3><p>Three full changes of clothes, a bag for wet clothes, spare shoes that can get wet and the nap stuffed animal.</p></section>
+<section><h3>Warm-up</h3><p>Walk past the school, say the teacher’s name, look at the <a href="#album">Holiday album</a>. <span class="g">She</span> will want to tell stories.</p></section>
+<section><h3>First days</h3><p>Expect more accidents and more hugs. Don’t start another change: starting or changing schools is on the list of bad times for that<sup><a href="#fonte-15" aria-label="Source 15">15</a></sup>.</p></section>
+<section><h3>Back in diapers?</h3><p>That’s fine. Agree on it with the school and pick it up again once <span class="g">she</span> has settled in.</p></section>
+</div>
+</article>
+
+<article class="cap" hidden id="g-livros" data-n="Books, songs and materials" data-r="What to read, what to sing and the holiday box" data-i="livros" data-c="y">
+<h3>To say goodbye to the pacifier</h3><ul class="lista">
+<li>Pacifiers Are Not Forever, by Elizabeth Verdick</li>
+<li>A chupeta de Nina, by Christine Naumann-Villemin (in Portuguese)</li>
+<li>O balde das chupetas, by Bia Hetzel and Mariana Massarani (in Portuguese)</li>
+<li>Pipo, o troca-chupetas, by Tatiana Sotero and Jarbas Domingos (in Portuguese)</li>
+</ul><p>The three in Portuguese come from the Brazilian site Catraca Livre<sup><a href="#fonte-34" aria-label="Source 34">34</a></sup>. Some may be out of print: try the library or a used bookstore.</p>
+<h3>To talk about the potty</h3><ul class="lista">
+<li>Peek-a-Poo: What’s in Your Diaper?, by Guido van Genechten</li>
+<li>Once Upon a Potty, by Alona Frankel</li>
+</ul>
+<h3>To repeat every night</h3><ul class="lista">
+<li>The Very Hungry Caterpillar, by Eric Carle</li>
+<li>From Head to Toe, by Eric Carle</li>
+<li>The Napping House, by Audrey Wood</li>
+</ul>
+<h3>Songs with gestures</h3>
+<p class="nuvem"><span>The Itsy Bitsy Spider</span><span>Head, Shoulders, Knees and Toes</span><span>The Wheels on the Bus</span><span>Five Little Ducks</span><span>Old MacDonald</span><span>Ring Around the Rosie</span><span>If You’re Happy and You Know It</span></p>
+<h3>The holiday box</h3><p>With this you can do almost everything. Check off what you already have.</p>
+<div class="sin"><div><label class="ck"><input type="checkbox" data-k="m-0-0"><span>Kraft paper and old magazines</span></label><label class="ck"><input type="checkbox" data-k="m-0-1"><span>Masking tape and packing tape</span></label><label class="ck"><input type="checkbox" data-k="m-0-2"><span>Chunky crayons</span></label><label class="ck"><input type="checkbox" data-k="m-0-3"><span>Chunky chalk</span></label><label class="ck"><input type="checkbox" data-k="m-0-4"><span>Glue stick</span></label><label class="ck"><input type="checkbox" data-k="m-0-5"><span>Wide brush</span></label></div>
+<div><label class="ck"><input type="checkbox" data-k="m-1-0"><span>Food coloring</span></label><label class="ck"><input type="checkbox" data-k="m-1-1"><span>Cornstarch, flour and salt</span></label><label class="ck"><input type="checkbox" data-k="m-1-2"><span>Mild dish soap and a bubble wand</span></label><label class="ck"><input type="checkbox" data-k="m-1-3"><span>Shallow basin, cups and a funnel</span></label><label class="ck"><input type="checkbox" data-k="m-1-4"><span>Two sponges</span></label><label class="ck"><input type="checkbox" data-k="m-1-5"><span>Popsicle mold</span></label></div>
+<div><label class="ck"><input type="checkbox" data-k="m-2-0"><span>Light ball</span></label><label class="ck"><input type="checkbox" data-k="m-2-1"><span>Cardboard boxes</span></label><label class="ck"><input type="checkbox" data-k="m-2-2"><span>6 plastic bottles</span></label><label class="ck"><input type="checkbox" data-k="m-2-3"><span>Old socks</span></label><label class="ck"><input type="checkbox" data-k="m-2-4"><span>Bedsheet and flashlight</span></label><label class="ck"><input type="checkbox" data-k="m-2-5"><span>A doll that can get wet</span></label></div></div>
+</article>
+
+<article class="cap" hidden id="g-fontes" data-n="Sources" data-r="Where each piece of information came from" data-i="fontes" data-c="b">
+<p class="abre">Consulted on December 17 and 21, 2026. The activities and recipes are common practice in early childhood education, adapted for 2 and a half. Where there is no number, the advice is common practice in child care and didn’t come from these pages. Several sources are Brazilian and in Portuguese, because the guide was written in Brazil.</p>
+<ol class="fts"><li id="fonte-1">CDC, United States. <a href="https://www.cdc.gov/act-early/milestones/30-months.html" target="_blank" rel="noopener">Milestones by 30 months</a></li>
+<li id="fonte-2">Brazilian Society of Pediatrics. <a href="https://www.sbp.com.br/sociedade-brasileira-de-pediatria-atualiza-orientacoes-para-criancas-e-adolescentes-na-era-digital/" target="_blank" rel="noopener">Guidance for children and teenagers in the digital age (2024, in Portuguese)</a></li>
+<li id="fonte-3">Grupo Hospitalar Conceição, Brazil. <a href="https://escolaghc.ghc.com.br/natsghc/Aten%C3%A7%C3%A3o%20%C3%A0%20Sa%C3%BAde%20da%20Crian%C3%A7a%200-12%20anos%202023.pdf" target="_blank" rel="noopener">Health care for children from 0 to 12 (2023, in Portuguese)</a></li>
+<li id="fonte-4">Dauch and colleagues, Infant Behavior and Development, 2018. <a href="https://pubmed.ncbi.nlm.nih.gov/29190457/" target="_blank" rel="noopener">The influence of the number of toys in the environment on toddlers’ play</a></li>
+<li id="fonte-5">American Academy of Pediatrics, HealthyChildren. <a href="https://www.healthychildren.org/English/health-issues/injuries-emergencies/Pages/Choking-Prevention.aspx" target="_blank" rel="noopener">Choking prevention</a></li>
+<li id="fonte-6">American Academy of Pediatrics, 2018. <a href="https://www.healthychildren.org/English/news/Pages/healthier-children-play-according-to-the-aap.aspx" target="_blank" rel="noopener">The power of play</a></li>
+<li id="fonte-7">Gilkerson and colleagues, Pediatrics, 2018. <a href="https://pubmed.ncbi.nlm.nih.gov/30201624/" target="_blank" rel="noopener">Language experience in the second year of life and language outcomes in late childhood</a></li>
+<li id="fonte-8">Levine and colleagues, 2010, and Gunderson and Levine, 2011. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3177161" target="_blank" rel="noopener">Some types of parent number talk count more than others</a></li>
+<li id="fonte-9">Mol and colleagues, 2008. <a href="https://scholarlypublications.universiteitleiden.nl/access/item%3A2899524/view" target="_blank" rel="noopener">Added value of dialogic parent-child book readings: a meta-analysis</a></li>
+<li id="fonte-10">Noble and colleagues, 2020. <a href="https://pubs.asha.org/doi/10.1044/2020_JSLHR-19-00288" target="_blank" rel="noopener">Trial of interactive reading with children from 2 and a half to 3</a></li>
+<li id="fonte-11">Christakis and colleagues, 2007. <a href="https://www.eurekalert.org/news-releases/739332" target="_blank" rel="noopener">Effect of block play on language acquisition and attention in toddlers</a></li>
+<li id="fonte-12">Ministry of Education, Brazil. <a href="http://basenacionalcomum.mec.gov.br/images/BNCC_EI_EF_110518_versaofinal_site.pdf" target="_blank" rel="noopener">National Common Curricular Base, final version (2018, in Portuguese)</a></li>
+<li id="fonte-13">CDC, United States. <a href="https://www.cdc.gov/act-early/milestones/index.html" target="_blank" rel="noopener">Learn the Signs. Act Early: milestones and screening</a></li>
+<li id="fonte-14">Brazilian Society of Pediatrics and Brazilian Society of Urology. <a href="https://www.sbp.com.br/fileadmin/user_upload/22076c-MO_-_Treinamento_Esfincteriano.pdf" target="_blank" rel="noopener">Toilet training: guidance manual (2019, in Portuguese)</a></li>
+<li id="fonte-15">Zero to Three. <a href="https://www.zerotothree.org/resource/all-about-learning-to-use-the-toilet/" target="_blank" rel="noopener">Potty training: learning to use the toilet</a></li>
+<li id="fonte-16">American Academy of Pediatric Dentistry. <a href="https://www.aapd.org/research/oral-health-policies--recommendations/p_pacifiers.pdf/" target="_blank" rel="noopener">Policy on pacifiers (2024 revision)</a></li>
+<li id="fonte-17">University of São Paulo, e-Disciplinas. <a href="https://edisciplinas.usp.br/mod/resource/view.php?id=2949293" target="_blank" rel="noopener">Pacifier use, with the position of the Brazilian pediatric dentistry association and the Ministry of Health (in Portuguese)</a></li>
+<li id="fonte-18">Brazilian Society of Pediatrics. <a href="https://www.sbp.com.br/pediatria-para-familias/primeira-infancia/uso-de-chupeta-os-pros-e-os-contras/" target="_blank" rel="noopener">Pacifier use: pros and cons (2023, in Portuguese)</a></li>
+<li id="fonte-19">Banner Health. <a href="https://bannerhealth.com/healthcareblog/advise-me/bye-bye-pacifier-when-and-how-to-stop" target="_blank" rel="noopener">Bye-bye pacifier: when and how to stop</a></li>
+<li id="fonte-20">Cleveland Clinic. <a href="https://health.clevelandclinic.org/tips-to-wean-your-baby-from-pacifiers" target="_blank" rel="noopener">When should kids stop using pacifiers?</a></li>
+<li id="fonte-21">American Academy of Pediatrics, HealthyChildren. <a href="https://www.healthychildren.org/English/ages-stages/toddler/toilet-training/Pages/The-Right-Age-to-Toilet-Train.aspx" target="_blank" rel="noopener">The right age to toilet train</a></li>
+<li id="fonte-22">Brazilian Society of Pediatrics. <a href="https://www.sbp.com.br/pediatria-para-familias/cuidados-com-a-saude/enurese-xixi-na-cama/" target="_blank" rel="noopener">Bedwetting (2023, in Portuguese)</a></li>
+<li id="fonte-23">Brazilian Society of Pediatrics. <a href="https://www.sbp.com.br/?p=14537" target="_blank" rel="noopener">Page on toilet training (in Portuguese)</a></li>
+<li id="fonte-24">Brazilian Lifesaving Society. <a href="https://cb.es.gov.br/Media/CBMES/PDF%27s/CEIB/Guarda%20Vidas/AFOGAMENTOS_Boletim_Brasil_2025.pdf" target="_blank" rel="noopener">Brazil Bulletin 2025, with 2023 data (in Portuguese)</a></li>
+<li id="fonte-25">Folha de Pernambuco. <a href="https://www.folhape.com.br/noticia/amp/462402/pediatras-alertam-para-riscos-de-piscinas-inflaveis/" target="_blank" rel="noopener">Pediatricians warn of the risks of inflatable pools, with a note from the SBP (in Portuguese)</a></li>
+<li id="fonte-26">Agência Brasil, October 2025. <a href="https://agenciabrasil.ebc.com.br/saude/noticia/2025-10/associacao-muda-tecnicas-de-desengasgo-em-bebes-criancas-e-adultos" target="_blank" rel="noopener">Choking rescue techniques change for babies, children and adults (American Heart Association; in Portuguese)</a></li>
+<li id="fonte-27">MSD Manual. <a href="https://www.msdmanuals.com/pt-br/profissional/medicina-de-cuidados-cr%C3%ADticos/como-fazer-procedimentos-b%C3%A1sicos-para-as-vias-respirat%C3%B3rias/como-fazer-a-manobra-de-heimlich-em-adultos-ou-crian%C3%A7as-conscientes" target="_blank" rel="noopener">Abdominal thrusts and back blows in conscious adults or children (in Portuguese)</a></li>
+<li id="fonte-28">Portal Afya. <a href="https://portal.afya.com.br/pediatria/verao-chegando-como-prevenir-afogamento-das-criancas" target="_blank" rel="noopener">Summer is coming: how to prevent child drowning, with SBP recommendations (in Portuguese)</a></li>
+<li id="fonte-29">Brazilian Society of Pediatrics. <a href="https://www.sbp.com.br/fotoprotecao-na-crianca/" target="_blank" rel="noopener">Sun protection in children (in Portuguese)</a></li>
+<li id="fonte-30">Brazilian Society of Pediatrics, 2024. <a href="https://www.sbp.com.br/pediatria-para-familias/cuidados-com-a-saude/uso-da-vitamina-d-e-fotoprotecao-ainda-se-indica-banho-de-sol-em-lactentes/" target="_blank" rel="noopener">Use of vitamin D and sun protection (in Portuguese)</a></li>
+<li id="fonte-31">Anvisa, Brazil’s health agency, via Jornal do Brasil. <a href="https://www.jb.com.br/editorias/2026/12/06/repelente-para-crianca-verao-idade-anvisa.html" target="_blank" rel="noopener">Repellent for children in summer: rules by age (December 6, 2026, in Portuguese)</a></li>
+<li id="fonte-32">Brazilian Society of Pediatrics. <a href="https://www.sbp.com.br/fileadmin/user_upload/2012/12/Repelentes-2015.pdf" target="_blank" rel="noopener">Repellents (2015, in Portuguese)</a></li>
+<li id="fonte-33">Portal do Trânsito, 2026. <a href="https://www.portaldotransito.com.br/noticias/mobilidade-e-tecnologia/seguranca/seu-filho-ja-pode-trocar-de-cadeirinha-pela-idade-por-seguranca-talvez-seja-melhor-esperar/" target="_blank" rel="noopener">When to change car seats, with Brazil’s traffic rules (in Portuguese)</a></li>
+<li id="fonte-34">Catraca Livre. <a href="https://catracalivre.com.br/educacao/livros-largar-a-chupeta/" target="_blank" rel="noopener">Books to help little ones give up the pacifier (in Portuguese)</a></li>
+</ol>
+</article>
+
+  <p class="acoes" style="margin-top:36px"><a class="bt dois" id="g-prox" href="#rotina"></a></p></div></div>
+</section>
+
+<!-- DIÁRIO -->
+<section id="v-diario" hidden>
+  <div class="band eva f-v"><h1>Holiday diary</h1><p id="d-conta"></p><div class="barra" id="d-barra" style="background:rgba(255,255,255,.28)"><i style="width:0;background:#ffcf24"></i></div></div>
+  <div class="band sec" style="padding-top:12px"><h2>Sticker album</h2><div class="album" id="album"></div></div>
+  <div class="band sec"><h2>Latest activities</h2><div id="ultimas"></div></div>
+  <div class="band sec"><h2>What showed up most</h2><div id="equilibrio"></div></div>
+  <div class="band sec" id="diario-penico"><h2>Potty</h2><p id="pen-conv"></p><div class="trio" role="group" aria-label="Log on the potty" id="pen-bt"></div><div id="pen-graf"></div><div id="pen-hoje"></div><div class="acoes" id="pen-copia" hidden><button type="button" class="bt dois" data-cp="penico">Copy for the pediatrician</button></div></div>
+  <div class="band sec" id="diario-noites"><h2>Nights without a pacifier</h2><p>Tap a night to mark it: once, slept without; twice, used it; three times, clears.</p><div class="noites" id="noites"></div><p class="meta" id="noites-n"></p></div>
+  <div class="band sec"><h2>Summary for the school</h2><p>Gathers the favorites, the phrases you noted and where the potty and the pacifier stand.</p><div class="acoes"><button type="button" class="bt" data-cp="escola">Copy the summary</button></div></div>
+  <div class="band sec"><h2>Where it is saved</h2><p class="modo">Saved only on this device.</p><p>Deleting the icon or changing phones erases the diary. Save a copy now and then, in the Files app or in a WhatsApp chat.</p><div class="acoes"><button type="button" class="bt dois" data-copia-app>Save a copy</button><label class="bt dois arq">Bring in a copy<input type="file" accept="application/json,.json,text/plain" data-traz aria-label="Bring in a copy"></label></div><p class="meta quando-copia"></p></div>
+</section>
+</main>
+
+<nav class="abas" aria-label="Main"><span class="marca">Holidays at two and a half</span>
+  <a href="#hoje"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="5"/><path d="M11 1h2v4h-2zM11 19h2v4h-2zM1 11h4v2H1zM19 11h4v2h-4zM3.500 4.900l1.400-1.400 2.800 2.800-1.400 1.400zM16.300 17.700l1.400-1.400 2.800 2.800-1.400 1.400zM3.500 19.100l2.800-2.800 1.400 1.400-2.800 2.800zM16.300 6.300l2.800-2.800 1.400 1.400-2.800 2.800z"/></svg>Today</a> <a href="#brincar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.500 17.500 11h-11Z"/><rect x="2" y="13" width="9" height="9" rx="1.600"/><circle cx="17.500" cy="17.500" r="4.700"/></svg>Play</a> <a href="#plano"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M6 1h2.500v2.500h7V1H18v2.500h2A2 2 0 0 1 22 5.500V20a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5.500a2 2 0 0 1 2-2h2ZM4.500 9.500V19.500h15V9.500ZM7 12h4v4H7Z"/></svg>Plan</a> <a href="#guia"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 4.500C5.500 3 8.500 3.200 11.200 5v15.500C8.500 18.800 5.500 18.600 2 20ZM22 4.500C18.500 3 15.500 3.200 12.800 5v15.500c2.700-1.700 5.700-1.900 9.200-.5Z"/></svg>Guide</a> <a href="#diario"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M5 2h14a2 2 0 0 1 2 2v16a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2Zm7 3.500-1.900 4.100-4.400.5 3.300 3-.9 4.400 3.900-2.200 3.900 2.200-.9-4.400 3.300-3-4.400-.5Z"/></svg>Diary</a>
+</nav>
+
+<dialog id="ficha" aria-labelledby="ficha-t"><button type="button" class="fecha" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button><div id="ficha-c"></div></dialog>
+
+<dialog id="escolha" aria-labelledby="ec-t"><button type="button" class="fecha" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button><div class="ec"><h2 id="ec-t" tabindex="-1">Which one do you want?</h2><div class="ed" id="ed"></div><div class="acoes" style="justify-content:center"><button type="button" class="bt dois" id="outras">Two others</button></div></div></dialog>
+
+<dialog id="ajustes" aria-labelledby="a-t"><button type="button" class="fecha" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button><div class="fc"><h2 id="a-t" tabindex="-1">Settings</h2>
+  <div class="campo"><label for="a-nome">Name or nickname</label><input id="a-nome" maxlength="24" autocomplete="off" placeholder="Optional"><small>It appears in the stories and in the texts you copy.</small></div>
+  <div class="campo"><span id="a-gl">Write as</span><div class="seg" role="group" aria-labelledby="a-gl"><button type="button" data-g="f">she</button><button type="button" data-g="m">he</button></div></div>
+  <div class="campo"><span id="a-al">The day starts at</span><div class="passo" role="group" aria-labelledby="a-al"><button type="button" data-ac="-0.5" aria-label="Half an hour earlier">–</button><output id="a-acorda" aria-live="polite"></output><button type="button" data-ac="0.5" aria-label="Half an hour later">+</button></div><small>Nap, bath and bedtime move along with it.</small></div>
+  <div class="campo"><label for="a-ini">First day of the holidays</label><input type="date" id="a-ini"></div>
+  <div class="campo"><label for="a-volta">Back to school</label><input type="date" id="a-volta"><small>The date changes from school to school. Check the calendar or the class group.</small></div>
+  <div class="campo"><span id="a-fl">We will work on</span><div class="seg" id="a-foco" role="group" aria-labelledby="a-fl"><button type="button" data-foco="penico">Potty</button><button type="button" data-foco="chupeta">Pacifier</button><button type="button" data-foco="nada">Just playing</button></div></div>
+  <div class="campo"><span>Language</span><p><a href="/ferias/" hreflang="pt-BR" lang="pt-BR">Português</a></p></div>
+  <div class="campo"><span>Where it is saved</span><p class="modo">Saved only on this device.</p></div>
+  <div class="campo"><span>Backup copy</span><div class="acoes"><button type="button" class="bt dois" data-copia-app>Save a copy</button><label class="bt dois arq">Bring in a copy<input type="file" accept="application/json,.json,text/plain" data-traz aria-label="Bring in a copy"></label></div><small><span class="quando-copia"></span> Bringing in the copy from another phone joins the two diaries, without erasing anything.</small></div>
+  <div class="acoes"><button type="button" class="bt" onclick="this.closest('dialog').close()">Done</button><button type="button" class="bt tres" id="zera">Erase everything and start over</button></div></div></dialog>
+
+<dialog id="cola" aria-labelledby="cola-h"><button type="button" class="fecha" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button><div class="fc"><h2 id="cola-h" tabindex="-1">Copy from here</h2><p>Press and hold the text, choose “Select all” and copy.</p><textarea id="cola-t" readonly style="min-height:46vh" aria-label="Text to copy"></textarea></div></dialog>
+
+<div id="aviso" role="status" hidden></div>
+<!--CODIGO-->
+</body>
+</html>
