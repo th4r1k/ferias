@@ -50,7 +50,7 @@ python3 fonte/monta.py
 | `index.html` | Telas e textos do guia |
 | `figuras.js` | Os desenhos, em SVG |
 | `app.js`, `app.css` | Funcionamento e aparência |
-| `casca.js`, `casca.css`, `sw.js` | Instalação, uso sem internet e cópia de segurança |
+| `casca.js`, `casca.css`, `sw.js` | Instalação, uso sem internet, cópia de segurança e o barco que volta para a ilha na página principal |
 
 Os ícones são desenhados no repositório do site, em [`inicio/fonte/arte/icones/`](https://github.com/th4r1k/th4r1k.github.io/tree/main/inicio/fonte/arte/icones).
 

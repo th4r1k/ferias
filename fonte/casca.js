@@ -70,6 +70,13 @@ function fora() {
   }).catch(() => { });
 }
 
+/* ---------- a ilha deste app, na página principal ----------
+   Se a página das ilhas ficou aberta antes desta, o barco volta para ela como estava, sem carregar de novo. */
+document.addEventListener('click', e => {
+  const a = e.target.closest('.barco,#ilhas a'); if (!a || e.button || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+  try { const n = navigation, v = n.entries().slice(0, n.currentEntry.index).reverse().find(x => x.url === a.href); if (v) { e.preventDefault(); n.traverseTo(v.key); } } catch (x) { }
+});
+
 /* a barra do relógio do iPhone pega a cor da faixa de cada tela */
 function cor() { const m = $('tema'), t = $('teto'); if (m && t) m.content = getComputedStyle(t).backgroundColor; }
 
