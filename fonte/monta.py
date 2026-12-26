@@ -5,7 +5,7 @@ Uso: python3 fonte/monta.py                 (português; só precisa do Python 3
 import hashlib, pathlib, runpy, shutil, sys
 F = pathlib.Path(__file__).resolve().parent
 le = lambda n: (F / n).read_text(encoding='utf-8')
-ASSETS = ('gabarito.woff2', 'atkinson.woff2', 'icone-180.png', 'icone-192.png', 'icone-512.png')
+ASSETS = ('gabarito.woff2', 'atkinson.woff2', 'icone-180.png', 'icone-192.png', 'icone-512.png', 'icone-mascara-512.png')
 
 
 def monta(P, html, codigo, manifesto, prefixo):

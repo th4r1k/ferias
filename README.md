@@ -52,6 +52,8 @@ python3 fonte/monta.py
 | `app.js`, `app.css` | Funcionamento e aparência |
 | `casca.js`, `casca.css`, `sw.js` | Instalação, uso sem internet e cópia de segurança |
 
+Os ícones são desenhados no repositório do site, em [`inicio/fonte/arte/icones/`](https://github.com/th4r1k/th4r1k.github.io/tree/main/inicio/fonte/arte/icones).
+
 A versão do `sw.js` muda sozinha. Quem já instalou recebe o aviso "Chegou uma versão nova" na próxima vez que abrir, e os dados continuam.
 
 O guia é orientação geral e não substitui o pediatra. As fontes estão no último capítulo. As letras Gabarito e Atkinson Hyperlegible Next usam a licença SIL OFL, em `fonte/licenca-*.txt`.
