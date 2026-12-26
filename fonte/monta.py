@@ -36,6 +36,7 @@ if len(sys.argv) > 2 and sys.argv[1] == '--en':
         return c
     for n in ASSETS:
         shutil.copyfile(F.parent / n, P / n)
+    shutil.copyfile(F / 'en/capa.jpg', P / 'capa.jpg')      # imagem de compartilhar
     monta(P, le('en/index.html'), [le('figuras.js'), le('en/brincadeiras.js'), troca('casca.js', T['CASCA']), troca('app.js', T['APP'])], le('en/manifest.webmanifest'), 'en-ferias-')
 else:
     monta(F.parent, le('index.html'), [le(n) for n in ('figuras.js', 'brincadeiras.js', 'casca.js', 'app.js')], le('manifest.webmanifest'), 'ferias-')
